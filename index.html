@@ -1,0 +1,1115 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Montélia — Cafés de Origem | Café especial do Sul de Minas</title>
+<meta name="description" content="Café Montélia: cafés especiais do Sul de Minas. Sabor, aroma e tradição mineira nas linhas Chocolate e Gourmet, em embalagens de 250g e 500g. Varejo e revenda pelo WhatsApp.">
+<meta name="theme-color" content="#123524">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="favicon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Montélia — Cafés de Origem">
+<meta property="og:description" content="A essência das montanhas em cada xícara. Cafés especiais do Sul de Minas — varejo e revenda pelo WhatsApp.">
+<meta property="og:image" content="assets/og-montelia.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --cream:#f6ead3; --cream-2:#fbf3e2; --off:#fffaf0;
+  --caramel:#c98a4b; --gold:#855c12; --gold-2:#d4af5f; --gold-soft:#e8cf9a;
+  --espresso:#2b1a0e; --espresso-2:#4a2c17; --ink:#33200f;
+  --green:#123524; --green-2:#1a4a32;
+  --shadow:0 30px 60px -20px rgba(74,44,23,.35);
+  --radius:28px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html.lenis,html.lenis body{height:auto}
+.lenis.lenis-smooth{scroll-behavior:auto!important}
+body{font-family:"DM Sans",system-ui,sans-serif;color:var(--ink);background:var(--cream-2);overflow-x:hidden;-webkit-font-smoothing:antialiased;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+::selection{background:var(--gold-2);color:var(--espresso)}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.02}
+.eyebrow{font-size:.72rem;letter-spacing:.34em;text-transform:uppercase;font-weight:700;color:var(--gold)}
+.wrap{width:min(1240px,100% - 40px);margin-inline:auto}
+.cursor-dot,.cursor-ring{position:fixed;top:0;left:0;pointer-events:none;z-index:9999;border-radius:50%;display:none}
+.cursor-dot{width:8px;height:8px;background:var(--gold);transform:translate(-50%,-50%)}
+.cursor-ring{width:38px;height:38px;border:1.5px solid rgba(169,118,31,.65);transform:translate(-50%,-50%);transition:width .25s,height .25s,border-color .25s}
+.cursor-ring.is-hover{width:58px;height:58px;border-color:rgba(169,118,31,.95)}
+@media(hover:hover) and (pointer:fine){.cursor-dot,.cursor-ring{display:block}}
+header{position:fixed;inset:14px 0 auto;z-index:100;display:flex;justify-content:center;pointer-events:none;padding-inline:12px}
+.nav{pointer-events:auto;display:flex;align-items:center;gap:26px;background:rgba(255,250,240,.74);backdrop-filter:blur(16px) saturate(1.4);-webkit-backdrop-filter:blur(16px) saturate(1.4);border:1px solid rgba(169,118,31,.35);border-radius:999px;padding:8px 10px 8px 14px;box-shadow:0 18px 40px -18px rgba(74,44,23,.45);max-width:100%}
+.brand{display:flex;align-items:center;gap:11px;min-height:44px}
+.brand img{width:44px;height:44px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 2px var(--gold-soft)}
+.brand b{font-family:"Cormorant Garamond",serif;font-size:1.32rem;letter-spacing:.14em;color:var(--green);line-height:1}
+.brand small{display:block;font-size:.56rem;letter-spacing:.32em;color:var(--gold);font-weight:700;margin-top:3px}
+.nav-links{display:flex;gap:4px}
+.nav-links a{padding:12px 14px;border-radius:999px;font-size:.92rem;font-weight:500;color:var(--espresso-2);transition:background .25s,color .25s;min-height:44px;display:inline-flex;align-items:center}
+.nav-links a:hover{background:rgba(212,175,95,.22);color:var(--espresso)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:14px 28px;border-radius:999px;font-weight:700;font-size:.98rem;transition:box-shadow .25s,background .25s,color .25s;will-change:transform;text-align:center}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-wa{background:var(--green);color:#fdf6e3;box-shadow:0 16px 32px -14px rgba(18,53,36,.7)}
+.btn-wa:hover{background:var(--green-2)}
+.btn-brown{background:var(--espresso);color:var(--cream-2);box-shadow:0 16px 32px -14px rgba(43,26,14,.65)}
+.btn-brown:hover{background:var(--espresso-2)}
+.btn-ghost{border:1.5px solid var(--gold);color:var(--espresso);background:rgba(255,250,240,.35)}
+.btn-ghost:hover{background:rgba(212,175,95,.25)}
+.btn-nav{min-height:44px;padding:11px 20px;font-size:.92rem}
+.ribbons{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+/* ---------- hero filme scrollytelling (quadros WebP em canvas pinado) ---------- */
+.story{position:relative;height:560vh;background:#180d03}
+.story-sticky{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;display:flex;flex-direction:column}
+.story-stage{position:relative;flex:1;overflow:hidden;background:#180d03}
+.story-fallback{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 42%}
+.story-canvas{position:absolute;inset:0;width:100%;height:100%;display:block;opacity:0;transition:opacity .4s ease}
+html.film-on .story-fallback{opacity:0}
+.story-canvas.on{opacity:1}
+.story-scrim{position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(18,10,2,.62),rgba(18,10,2,.26) 42%,transparent 64%),linear-gradient(180deg,rgba(18,10,2,.42),transparent 44%)}
+.story-vignette{position:absolute;inset:0;pointer-events:none;background:radial-gradient(120% 92% at 50% 42%,transparent 58%,rgba(24,13,3,.3) 100%)}
+.story-panel{position:absolute;inset:0;z-index:3;pointer-events:none}
+.story-band{position:absolute;z-index:4;left:max(20px,calc((100vw - 1240px)/2));top:clamp(118px,17vh,176px);max-width:470px;pointer-events:none;will-change:opacity,transform;color:#fdf6e3}
+.story-band .eyebrow{display:flex;align-items:center;gap:14px;color:var(--gold-soft)}
+.story-band .eyebrow::before{content:"";width:44px;height:1.5px;background:currentColor;opacity:.75}
+.story-band h1,.story-band h2{font-size:clamp(2.6rem,4.6vw,4.2rem);margin:18px 0 18px;letter-spacing:-.01em;text-shadow:0 4px 30px rgba(0,0,0,.45)}
+.story-band h1 em,.story-band h2 em{font-style:italic;font-weight:500;color:var(--gold-soft)}
+.story-band .hero-sub{font-size:clamp(1.02rem,1.5vw,1.18rem);line-height:1.65;max-width:23rem;color:#f3e8cf;text-shadow:0 2px 16px rgba(0,0,0,.5)}
+.story-band-2,.story-band-3,.story-band-4{opacity:0;visibility:hidden}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}
+.story-band .btn-gold{letter-spacing:.14em;font-size:.92rem;padding:18px 34px}
+.hero-meta{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:26px;font-size:.9rem;font-weight:500;color:#f3e8cf}
+.hero-meta span{display:inline-flex;align-items:center;gap:8px}
+.hero-meta i{width:7px;height:7px;border-radius:50%;background:var(--gold-2);display:inline-block}
+.story-progress{position:absolute;z-index:5;right:max(20px,calc((100vw - 1240px)/2));top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:10px;pointer-events:none}
+.story-progress i{width:7px;height:7px;border-radius:50%;background:rgba(232,207,154,.4);box-shadow:0 0 0 1px rgba(24,13,3,.35);transition:background .3s,transform .3s}
+.story-progress i.on{background:var(--gold-2);transform:scale(1.45)}
+.scroll-hint{position:absolute;left:50%;bottom:24px;transform:translateX(-50%);z-index:5;display:flex;flex-direction:column;align-items:center;gap:8px;color:#fdf6e3;font-size:.66rem;letter-spacing:.32em;text-transform:uppercase;font-weight:700;text-shadow:0 2px 12px rgba(0,0,0,.6);pointer-events:none}
+.scroll-hint i{width:1.5px;height:42px;background:linear-gradient(180deg,var(--gold-soft),transparent);display:block}
+/* splash de preload: todos os quadros decodificados antes de liberar */
+html.film-loading{overflow:hidden}
+.film-splash{position:absolute;inset:0;z-index:6;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;background:radial-gradient(90% 80% at 50% 40%,#1d4a32 0%,#123524 52%,#0c2718 100%);color:#fdf6e3;transition:opacity .8s ease;text-align:center;padding:24px}
+.film-splash.done{opacity:0;pointer-events:none}
+.film-splash img{width:84px;height:84px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 2px var(--gold-soft),0 24px 48px -18px rgba(0,0,0,.6)}
+.film-splash .splash-name{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:1.15rem;letter-spacing:.34em;text-indent:.34em}
+.film-splash p{font-size:.92rem;color:var(--gold-soft);letter-spacing:.06em}
+.splash-bar{width:min(260px,64vw);height:3px;border-radius:99px;background:rgba(232,207,154,.25);overflow:hidden}
+.splash-bar i{display:block;height:100%;width:100%;background:var(--gold-2);transform-origin:0 50%;transform:scaleX(0)}
+/* fallback estático: prefers-reduced-motion ou falha de carregamento */
+html.story-static .story{height:auto}
+html.story-static .story-sticky{position:relative;height:auto}
+html.story-static .story-stage{height:72svh;flex:none}
+html.story-static .story-canvas,html.story-static .film-splash,html.story-static .scroll-hint,html.story-static .story-progress,html.story-static .story-scrim{display:none}
+html.story-static .story-band{position:relative;left:auto;top:auto;bottom:auto;transform:none;opacity:1!important;visibility:visible!important;pointer-events:auto;max-width:760px;margin:0 auto;padding:30px 20px 0;color:var(--espresso)}
+html.story-static .story-band .eyebrow{color:var(--gold)}
+html.story-static .story-band h1,html.story-static .story-band h2{text-shadow:none}
+html.story-static .story-band h1 em,html.story-static .story-band h2 em{color:var(--gold)}
+html.story-static .story-band .hero-sub{color:#4d3013;text-shadow:none}
+html.story-static .hero-meta{color:#5f3f1c}
+html.story-static .story-panel{position:relative;inset:auto;padding-bottom:56px;background:var(--cream-2);pointer-events:auto}
+.w-mask{display:inline-block;overflow:hidden;vertical-align:bottom;padding-bottom:.13em;margin-bottom:-.13em}
+.w-inner{display:inline-block;will-change:transform}
+section{position:relative}
+.section-pad{padding:clamp(84px,11vw,140px) 0}
+.sec-head{max-width:780px;margin-bottom:56px}
+.sec-head h2{font-size:clamp(2.4rem,5vw,4rem);color:var(--espresso);margin:18px 0}
+.sec-head h2 em{font-style:italic;color:var(--gold);font-weight:500}
+.sec-head p{font-size:1.08rem;line-height:1.7;color:#54371c}
+.essence{background:linear-gradient(180deg,#e9cf9f 0%,var(--cream-2) 24%);overflow:hidden}
+.essence-figure{position:relative;border-radius:36px;overflow:hidden;box-shadow:var(--shadow);aspect-ratio:21/9}
+.essence-figure img{width:100%;height:118%;object-fit:cover;will-change:transform}
+.essence-figure::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(18,53,36,.58),transparent 58%)}
+.essence-quote{position:absolute;z-index:2;left:clamp(22px,5vw,64px);bottom:clamp(22px,5vw,56px);max-width:640px;color:#fdf6e3}
+.essence-quote .eyebrow{color:var(--gold-soft)}
+.essence-quote h2{font-size:clamp(2.1rem,4.6vw,3.9rem);margin-top:14px;text-shadow:0 4px 30px rgba(0,0,0,.45)}
+.essence-quote h2 em{font-style:italic;color:var(--gold-soft);font-weight:500}
+.essence-cols{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:26px}
+.essence-card{background:var(--off);border:1px solid rgba(169,118,31,.28);border-radius:var(--radius);padding:34px 30px;box-shadow:0 22px 44px -26px rgba(74,44,23,.4)}
+.essence-card .num{font-family:"Cormorant Garamond",serif;font-size:1rem;color:var(--gold);letter-spacing:.22em;font-weight:700}
+.essence-card h3{font-size:1.75rem;color:var(--espresso);margin:12px 0 10px}
+.essence-card p{line-height:1.68;color:#54371c;font-size:.99rem}
+</style>
+</head>
+<body>
+<style>
+/* ---------- linhas ---------- */
+.linhas{background:radial-gradient(900px 560px at 100% 0%,rgba(232,207,154,.55),transparent 60%),var(--cream-2)}
+.linhas-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;perspective:1400px}
+.line-card{position:relative;border-radius:36px;overflow:hidden;background:var(--off);border:1px solid rgba(169,118,31,.3);box-shadow:0 34px 64px -30px rgba(74,44,23,.45);transform-style:preserve-3d;will-change:transform}
+.line-media{position:relative;aspect-ratio:4/3.4;overflow:hidden}
+.line-media img{width:100%;height:100%;object-fit:cover;transition:transform 1.1s cubic-bezier(.2,.7,.2,1)}
+.line-card:hover .line-media img{transform:scale(1.06)}
+.line-media::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(43,26,14,.45))}
+.line-tag{position:absolute;z-index:2;top:20px;left:20px;padding:9px 16px;border-radius:999px;background:rgba(255,250,240,.88);backdrop-filter:blur(8px);font-size:.68rem;letter-spacing:.28em;text-transform:uppercase;font-weight:700;color:var(--espresso)}
+.line-body{padding:34px 34px 38px}
+.line-body h3{font-size:2.5rem;color:var(--espresso)}
+.line-body h3 em{font-style:italic;color:var(--gold);font-weight:500}
+.line-body p{margin:14px 0 22px;line-height:1.7;color:#54371c;font-size:1.02rem}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px}
+.chip{padding:10px 18px;border-radius:999px;border:1.5px solid rgba(169,118,31,.55);font-weight:700;font-size:.92rem;color:var(--espresso-2);background:rgba(246,234,211,.6)}
+.chip b{color:var(--gold)}
+.line-card .btn{width:100%}
+.sizes-strip{margin-top:28px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px;background:var(--green);color:#f3e8cf;border-radius:28px;padding:28px 34px;box-shadow:0 30px 54px -26px rgba(18,53,36,.65)}
+.sizes-strip h3{font-size:1.9rem;color:#fdf6e3}
+.sizes-strip p{opacity:.88;line-height:1.6;max-width:34rem}
+.sizes-nums{display:flex;gap:34px}
+.sizes-nums div{text-align:center}
+.sizes-nums b{font-family:"Cormorant Garamond",serif;font-size:2.6rem;color:var(--gold-soft);display:block;line-height:1}
+.sizes-nums span{font-size:.72rem;letter-spacing:.26em;text-transform:uppercase;opacity:.85}
+
+/* ---------- galeria / carrossel por botões (sem vínculo com a rolagem) ---------- */
+.galeria{background:linear-gradient(180deg,var(--cream-2),#f0dcb2 55%,#e6c98f);overflow:hidden}
+.galeria-head{padding:clamp(84px,10vw,120px) 0 10px}
+.h-viewport{overflow:hidden;touch-action:pan-y;cursor:grab;-webkit-tap-highlight-color:transparent}
+.h-viewport:focus-visible{outline:3px solid var(--gold);outline-offset:-3px}
+.h-viewport.is-dragging{cursor:grabbing}
+.h-track{display:flex;gap:26px;padding:34px max(20px,calc((100vw - 1240px)/2)) 14px;width:max-content;will-change:transform;transition:transform .75s cubic-bezier(.22,.61,.21,1);user-select:none;-webkit-user-select:none}
+.h-track.no-transition{transition:none}
+.h-panel{position:relative;width:min(72vw,760px);flex:none;border-radius:36px;overflow:hidden;box-shadow:var(--shadow);aspect-ratio:16/10.5}
+.h-panel img{width:100%;height:100%;object-fit:cover;pointer-events:none;-webkit-user-drag:none}
+/* véu só na faixa da legenda: o resto da foto fica livre */
+.h-panel::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 60%,rgba(26,15,5,.62))}
+.h-cap{position:absolute;z-index:2;left:24px;right:24px;bottom:18px;color:#fdf6e3}
+.h-cap .eyebrow{color:var(--gold-soft)}
+.h-cap h3{font-size:clamp(1.5rem,2.6vw,2.15rem);margin:5px 0 4px}
+.h-cap p{opacity:.92;line-height:1.5;font-size:.95rem;max-width:30rem}
+/* controles discretos, fora da foto: uma faixa compacta logo abaixo */
+.h-controls{width:min(1240px,100% - 40px);margin:2px auto 0;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.h-meta{display:flex;align-items:center;gap:10px;min-width:0}
+.h-counter{font-family:"Cormorant Garamond",Georgia,serif;font-size:1.05rem;font-weight:600;letter-spacing:.08em;color:var(--espresso);white-space:nowrap}
+.h-counter span{color:var(--gold)}
+.h-dots{display:flex;align-items:center}
+.h-dot{width:28px;height:44px;padding:0;border:0;background:none;cursor:pointer;display:flex;align-items:center;justify-content:center;border-radius:999px;-webkit-tap-highlight-color:transparent}
+.h-dot i{display:block;width:6px;height:6px;border-radius:99px;background:rgba(133,92,18,.38);transition:width .45s cubic-bezier(.22,.61,.21,1),background .3s}
+.h-dot:hover i{background:rgba(133,92,18,.65)}
+.h-dot.is-active i{width:20px;background:var(--espresso)}
+.h-dot:focus-visible,.h-btn:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.h-buttons{display:flex;gap:8px;flex:none}
+/* 44px = toque mínimo; visual leve e translúcido, sem bloco sólido */
+.h-btn{width:44px;height:44px;border-radius:50%;cursor:pointer;display:flex;align-items:center;justify-content:center;border:1px solid rgba(133,92,18,.45);background:rgba(255,250,240,.55);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);color:var(--espresso);box-shadow:0 6px 16px -10px rgba(43,26,14,.45);transition:background .25s,transform .15s;-webkit-tap-highlight-color:transparent}
+.h-btn svg{width:18px;height:18px;transition:transform .25s}
+.h-btn:hover{background:rgba(255,250,240,.9)}
+.h-btn-prev:hover svg{transform:translateX(-2px)}
+.h-btn-next:hover svg{transform:translateX(2px)}
+.h-btn:active{transform:scale(.94)}
+.h-live{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.galeria-foot{height:clamp(44px,6vw,72px)}
+
+/* ---------- instagram ---------- */
+.insta{background:var(--cream-2)}
+.insta-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.insta-post{position:relative;border-radius:26px;overflow:hidden;aspect-ratio:1;box-shadow:0 24px 44px -24px rgba(74,44,23,.45)}
+.insta-post img{width:100%;height:100%;object-fit:cover;transition:transform 1s cubic-bezier(.2,.7,.2,1)}
+.insta-post:hover img{transform:scale(1.07)}
+.insta-post figcaption{position:absolute;inset:auto 0 0;padding:44px 20px 18px;color:#fdf6e3;font-weight:600;font-size:.95rem;background:linear-gradient(180deg,transparent,rgba(26,15,5,.78));display:flex;align-items:center;gap:10px}
+.insta-post figcaption svg{width:20px;height:20px;flex:none}
+.insta-cta{display:flex;justify-content:center;margin-top:44px}
+
+/* ---------- pedidos ---------- */
+.pedidos{background:radial-gradient(1000px 620px at 50% -10%,rgba(212,175,95,.32),transparent 60%),linear-gradient(180deg,var(--green-2),var(--green) 55%,#0c2718);color:#f3e8cf;overflow:hidden}
+.pedidos .ribbons{opacity:.5}
+.pedidos-inner{position:relative;z-index:2;text-align:center;max-width:840px;margin-inline:auto}
+.pedidos .eyebrow{color:var(--gold-soft)}
+.pedidos h2{font-size:clamp(2.6rem,6vw,4.6rem);color:#fdf6e3;margin:20px 0}
+.pedidos h2 em{font-style:italic;color:var(--gold-soft);font-weight:500}
+.pedidos p{font-size:1.1rem;line-height:1.72;opacity:.92;max-width:40rem;margin-inline:auto}
+.pedidos-cards{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:48px 0;text-align:left}
+.pedido-card{background:rgba(255,250,240,.07);border:1px solid rgba(232,207,154,.35);border-radius:var(--radius);padding:32px 30px;backdrop-filter:blur(6px)}
+.pedido-card h3{font-size:1.85rem;color:#fdf6e3;margin-bottom:10px}
+.pedido-card p{font-size:.99rem;margin:0}
+.btn-gold{background:linear-gradient(135deg,var(--gold-2),#b98a34);color:#2b1a0e;box-shadow:0 20px 40px -16px rgba(212,175,95,.75);font-size:1.05rem;padding:18px 38px;min-height:60px}
+.btn-gold:hover{background:linear-gradient(135deg,#e2c078,#c49a42)}
+.pedidos-phone{margin-top:22px;font-size:1rem;opacity:.9}
+.pedidos-phone b{color:var(--gold-soft);letter-spacing:.04em}
+
+/* ---------- footer ---------- */
+footer{background:#0c2718;color:#d9c9a3;padding:54px 0 calc(40px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+.foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px}
+.foot .brand b{color:#fdf6e3}
+.foot nav{display:flex;flex-wrap:wrap;gap:6px}
+.foot nav a{padding:12px 14px;min-height:44px;display:inline-flex;align-items:center;border-radius:999px;font-weight:500}
+.foot nav a:hover{background:rgba(232,207,154,.14);color:#fdf6e3}
+.foot small{width:100%;opacity:.72;line-height:1.6;border-top:1px solid rgba(232,207,154,.18);padding-top:22px}
+
+/* ---------- responsivo ---------- */
+@media(max-width:980px){
+  .essence-figure{aspect-ratio:4/4.6}
+  .essence-cols{grid-template-columns:1fr}
+  .linhas-grid{grid-template-columns:1fr}
+  .pedidos-cards{grid-template-columns:1fr}
+  .h-panel{width:84vw;aspect-ratio:4/4.4}
+}
+@media(max-width:720px){
+  .nav-links{display:none}
+  .nav{gap:10px;padding:7px 8px 7px 12px;width:100%;justify-content:space-between}
+  .brand{gap:9px;flex:none}
+  .brand img{width:40px;height:40px}
+  .brand b{font-size:1.05rem;letter-spacing:.1em;white-space:nowrap}
+  .btn-nav{padding:11px 16px;white-space:nowrap;flex:none}
+  .btn-nav .btn-long{display:none}
+  .insta-grid{grid-template-columns:repeat(2,1fr);gap:12px}
+  .hero-ctas .btn{flex:1 1 100%}
+  .sizes-strip{flex-direction:column;align-items:flex-start}
+  .line-body{padding:28px 24px 32px}
+  .sec-head{margin-bottom:40px}
+  .h-cap{left:20px;right:20px;bottom:16px}
+  .h-cap h3{font-size:1.45rem}
+  .h-cap p{font-size:.9rem}
+  .h-controls{gap:8px}
+  .h-meta{gap:4px}
+  .h-counter{font-size:1rem}
+  .h-dot{width:24px}
+  .h-dot.is-active i{width:18px}
+  .h-buttons{gap:8px}
+  .h-btn{width:44px;height:44px}
+}
+@media(max-width:400px){
+  .brand small{display:none}
+  .insta-post figcaption{font-size:.82rem;padding:36px 14px 14px}
+}
+
+@media(max-width:820px){
+  .story{height:540vh}
+  .story-stage{flex:none;height:min(94vw,54svh)}
+  /* sem blur sobre a cena no celular: backdrop-filter repinta a cada quadro */
+  .nav{background:rgba(255,250,240,.94);backdrop-filter:none;-webkit-backdrop-filter:none}
+  .story-scrim{display:none}
+  .story-fallback{object-fit:contain}
+  .story-panel{position:relative;inset:auto;flex:1;background:linear-gradient(180deg,#241407,#180d03);overflow:hidden;pointer-events:auto}
+  .story-band{left:20px;right:20px;max-width:none;top:50%;bottom:auto;transform:translateY(-50%)}
+  .story-band .eyebrow{letter-spacing:.2em;font-size:.64rem;white-space:nowrap}
+  .story-band h1,.story-band h2{font-size:clamp(2.05rem,9vw,2.5rem);margin:10px 0}
+  .story-band .hero-sub{font-size:.93rem;line-height:1.5;text-shadow:none}
+  .hero-ctas{margin-top:16px;flex-wrap:nowrap}
+  .hero-ctas .btn{flex:1 1 0;min-height:50px;padding:12px 10px;font-size:.94rem;white-space:nowrap}
+  .hero-meta{margin-top:20px;gap:8px 18px;font-size:.85rem}
+  .story-progress{right:14px}
+  .scroll-hint{bottom:14px}
+  .scroll-hint i{height:30px}
+  html.story-static .story-stage{height:min(94vw,54svh)}
+  html.story-static .story-panel{background:var(--cream-2)}
+  html.story-static .story-band{left:auto;right:auto;top:auto;color:var(--espresso)}
+}
+@media(max-width:820px) and (max-height:760px){
+  .story-stage{height:min(88vw,50svh)}
+  html.story-static .story-stage{height:min(88vw,50svh)}
+  .story-band h1,.story-band h2{font-size:1.95rem}
+  .story-band .hero-sub{font-size:.88rem;line-height:1.45}
+  .hero-ctas .btn{min-height:48px}
+  .hero-meta{margin-top:14px;gap:6px 16px}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}
+}
+</style>
+
+<noscript><style>.story{height:auto}.story-sticky{position:relative;height:auto}.story-stage{height:72svh;flex:none}.story-canvas,.film-splash,.scroll-hint,.story-progress,.story-scrim{display:none}.story-band{position:relative;left:auto;top:auto;bottom:auto;transform:none;opacity:1;visibility:visible;pointer-events:auto;max-width:760px;margin:0 auto;padding:30px 20px 0;color:#2b1a0e}.story-band .eyebrow{color:#855c12}.story-band h1,.story-band h2{text-shadow:none}.story-band h1 em,.story-band h2 em{color:#855c12}.story-band .hero-sub{color:#4d3013;text-shadow:none}.hero-meta{color:#5f3f1c}.story-panel{position:relative;inset:auto;padding-bottom:56px;background:#fbf3e2;pointer-events:auto}@media(max-width:820px){.story-stage{height:min(94vw,54svh)}.story-fallback{object-fit:contain}}.h-viewport{overflow-x:auto;cursor:auto}.h-controls{display:none}</style></noscript>
+
+<div class="cursor-dot" aria-hidden="true"></div>
+<div class="cursor-ring" aria-hidden="true"></div>
+
+<header>
+  <div class="nav">
+    <a class="brand" href="#inicio" aria-label="Montélia — Cafés de Origem, voltar ao início">
+      <img src="assets/logo-montelia.jpg" alt="Logo Montélia — Cafés de Origem" width="44" height="44">
+      <span><b>MONTÉLIA</b><small>CAFÉS DE ORIGEM</small></span>
+    </a>
+    <nav class="nav-links" aria-label="Navegação principal">
+      <a href="#essencia">Essência</a>
+      <a href="#linhas">As linhas</a>
+      <a href="#origem">Origem</a>
+      <a href="#instagram">Instagram</a>
+    </nav>
+    <a class="btn btn-wa btn-nav magnetic" href="https://wa.me/5535999085623?text=Ol%C3%A1!%20Quero%20conhecer%20os%20caf%C3%A9s%20Mont%C3%A9lia." target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.48-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.14-.13.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.38-.02-.53-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.11 3.22 5.1 4.51.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.58-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35ZM12.04 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.83 9.83 0 0 1 6.99 2.9 9.83 9.83 0 0 1 2.9 7c0 5.45-4.45 9.87-9.9 9.87Zm8.42-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.48-8.41Z"/></svg>
+      <span><span class="btn-long">Pedir no </span>WhatsApp</span>
+    </a>
+  </div>
+</header>
+
+<main>
+<!-- 1 · HERO FILME SCROLLYTELLING: a xícara de cerâmica Montélia ancorada na mesa; o mundo ao redor dela muda com a rolagem -->
+<section class="story" id="inicio" aria-label="Montélia — Cafés de Origem: a xícara de cerâmica sobre a mesa de madeira diante da plantação de café ao amanhecer; conforme a rolagem, o café cai na xícara, o fundo se transforma em um café verde e acolhedor e a bebida pronta surge com vapor">
+  <div class="story-sticky">
+    <div class="story-stage" id="storyStage">
+      <img class="story-fallback" src="assets/poster-hero.webp" alt="Xícara de cerâmica Montélia sobre mesa de madeira, diante de uma plantação de café brasileira ao amanhecer">
+      <canvas class="story-canvas" id="storyCanvas" aria-hidden="true"></canvas>
+      <div class="story-scrim" aria-hidden="true"></div>
+      <div class="story-vignette" aria-hidden="true"></div>
+      <div class="story-progress" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></div>
+      <div class="scroll-hint" id="scrollHint" aria-hidden="true">Role<i></i></div>
+    </div>
+    <div class="story-panel" id="storyPanel">
+      <div class="story-band story-band-1" id="band1">
+        <p class="eyebrow">A origem</p>
+        <h1>Há uma origem em cada <em>grande café.</em></h1>
+        <p class="hero-sub">Dos melhores cenários da natureza nasce uma experiência que merece ser apreciada.</p>
+      </div>
+      <div class="story-band story-band-2" id="band2">
+        <p class="eyebrow">A essência</p>
+        <h2>Não é apenas café. É uma <em>experiência.</em></h2>
+        <p class="hero-sub">Aroma envolvente, sabor marcante e o cuidado de uma verdadeira cultura de origem.</p>
+      </div>
+      <div class="story-band story-band-3" id="band3">
+        <p class="eyebrow">A experiência</p>
+        <h2>Seu momento merece algo <em>extraordinário.</em></h2>
+        <p class="hero-sub">Permita-se desacelerar. Sinta o aroma. Aproveite cada instante.</p>
+      </div>
+      <div class="story-band story-band-4" id="band4">
+        <p class="eyebrow">Linhas Chocolate e Gourmet</p>
+        <h2>Montélia. <em>Cafés de origem.</em></h2>
+        <p class="hero-sub">Descubra o prazer de um café que transforma momentos.</p>
+        <div class="hero-ctas">
+          <template id="band4Cta"><a class="btn btn-gold" href="#linhas">CONHEÇA NOSSOS CAFÉS</a></template><noscript><a class="btn btn-gold" href="#linhas">CONHEÇA NOSSOS CAFÉS</a></noscript>
+        </div>
+      </div>
+    </div>
+    <div class="film-splash" id="filmSplash" aria-hidden="true">
+      <img src="assets/logo-montelia.jpg" alt="">
+      <p class="splash-name">MONTÉLIA</p>
+      <div class="splash-bar"><i id="splashBar"></i></div>
+      <p id="splashText">Preparando a xícara… 0%</p>
+    </div>
+  </div>
+</section>
+
+<!-- 2 · ESSÊNCIA -->
+<section class="essence section-pad" id="essencia">
+  <div class="wrap">
+    <figure class="essence-figure" id="essenceFigure">
+      <img id="essenceImg" src="assets/essencia-mesa.webp" alt="Mesa de madeira com saca de juta cheia de grãos de café e uma xícara fumegante, diante das montanhas do Sul de Minas ao amanhecer">
+      <figcaption class="essence-quote">
+        <p class="eyebrow">A essência Montélia</p>
+        <h2 data-split>A essência das montanhas em <em>cada xícara.</em></h2>
+      </figcaption>
+    </figure>
+    <div class="essence-cols">
+      <article class="essence-card reveal">
+        <p class="num">01 · ORIGEM</p>
+        <h3>Direto do Sul de Minas</h3>
+        <p>Uma das regiões cafeeiras mais respeitadas do Brasil é o ponto de partida de cada lote Montélia — altitude, clima e tradição que se percebem no aroma.</p>
+      </article>
+      <article class="essence-card reveal">
+        <p class="num">02 · CUIDADO</p>
+        <h3>Qualidade desde o grão</h3>
+        <p>A qualidade de um café especial começa muito antes da xícara: está na origem, no cultivo e na seleção dos grãos, com cuidado em cada etapa.</p>
+      </article>
+      <article class="essence-card reveal">
+        <p class="num">03 · TRADIÇÃO</p>
+        <h3>Sabor com história</h3>
+        <p>Sabor, aroma e tradição mineira em cada preparo — o café passado com calma, do jeito que a mesa mineira sempre pediu.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 3 · AS LINHAS -->
+<section class="linhas section-pad" id="linhas">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow">As linhas</p>
+      <h2 data-split>Duas linhas, <em>uma experiência</em> Montélia</h2>
+      <p>Café torrado e moído em embalagens de 250g e 500g, para o dia a dia em casa ou para abastecer o seu negócio. Escolha a sua e peça pelo WhatsApp.</p>
+    </div>
+
+    <div class="linhas-grid">
+      <article class="line-card tilt reveal">
+        <div class="line-media">
+          <img src="assets/linha-chocolate.webp" alt="Embalagem marrom da Linha Chocolate sobre mesa de madeira, com grãos de café, pedaços de chocolate e uma xícara de espresso fumegante" loading="lazy">
+          <span class="line-tag">Linha Chocolate</span>
+        </div>
+        <div class="line-body">
+          <h3>Torra de <em>Chocolate</em></h3>
+          <p>Aroma equilibrado, com notas de chocolate que abraçam o paladar. A xícara acolhedora para o café da manhã e para a pausa da tarde.</p>
+          <div class="chips">
+            <span class="chip">Embalagem <b>250g</b></span>
+            <span class="chip">Embalagem <b>500g</b></span>
+            <span class="chip">Torrado e moído</span>
+          </div>
+          <a class="btn btn-brown magnetic" href="https://wa.me/5535999085623?text=Ol%C3%A1!%20Quero%20pedir%20a%20Linha%20Chocolate%20do%20Caf%C3%A9%20Mont%C3%A9lia." target="_blank" rel="noopener">Pedir a Linha Chocolate</a>
+        </div>
+      </article>
+
+      <article class="line-card tilt reveal">
+        <div class="line-media">
+          <img src="assets/linha-gourmet.webp" alt="Embalagem verde da Linha Gourmet sobre juta e madeira, com grãos de café, cerejas vermelhas e xícara com latte art" loading="lazy">
+          <span class="line-tag">Linha Gourmet</span>
+        </div>
+        <div class="line-body">
+          <h3>Torra <em>Gourmet</em></h3>
+          <p>Aroma intenso e sabor refinado, para quem aprecia cada detalhe da xícara — do primeiro perfume ao último gole.</p>
+          <div class="chips">
+            <span class="chip">Embalagem <b>250g</b></span>
+            <span class="chip">Embalagem <b>500g</b></span>
+            <span class="chip">Torrado e moído</span>
+          </div>
+          <a class="btn btn-wa magnetic" href="https://wa.me/5535999085623?text=Ol%C3%A1!%20Quero%20pedir%20a%20Linha%20Gourmet%20do%20Caf%C3%A9%20Mont%C3%A9lia." target="_blank" rel="noopener">Pedir a Linha Gourmet</a>
+        </div>
+      </article>
+    </div>
+
+    <div class="sizes-strip reveal">
+      <div>
+        <h3>Para casa ou para o seu negócio</h3>
+        <p>Varejo para quem ama café de verdade e revenda para cafeterias, empórios e comerciantes que querem servir Montélia.</p>
+      </div>
+      <div class="sizes-nums">
+        <div><b>250g</b><span>embalagem</span></div>
+        <div><b>500g</b><span>embalagem</span></div>
+        <div><b>2</b><span>linhas</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 4 · ORIGEM / CARROSSEL POR BOTÕES -->
+<section class="galeria" id="origem">
+  <div class="wrap galeria-head">
+    <div class="sec-head reveal" style="margin-bottom:0">
+      <p class="eyebrow">Do grão à xícara</p>
+      <h2 data-split>Uma viagem pelas <em>montanhas</em></h2>
+      <p>Use as setas para passear da serra até a mesa posta, no seu ritmo.</p>
+    </div>
+  </div>
+  <div class="h-viewport" id="hViewport" role="region" aria-roledescription="carrossel" aria-label="Galeria: do grão à xícara. Use os botões anterior e próximo, os indicadores ou deslize para o lado." tabindex="0">
+    <div class="h-track" id="hTrack">
+      <figure class="h-panel" role="group" aria-roledescription="foto" aria-label="1 de 4: As montanhas do Sul de Minas">
+        <img src="assets/essencia-mesa.webp" alt="Montanhas do Sul de Minas ao amanhecer, com mesa de madeira, saca de grãos e xícara de café" loading="lazy" draggable="false">
+        <figcaption class="h-cap"><p class="eyebrow">Origem</p><h3>As montanhas do Sul de Minas</h3><p>Altitude e neblina da manhã: o cenário onde o Montélia começa.</p></figcaption>
+      </figure>
+      <figure class="h-panel" role="group" aria-roledescription="foto" aria-label="2 de 4: Grãos escolhidos um a um">
+        <img src="assets/galeria-graos.jpg" alt="Grãos de café torrados derramando de uma saca de juta sobre madeira" loading="lazy" draggable="false">
+        <figcaption class="h-cap"><p class="eyebrow">Seleção</p><h3>Grãos escolhidos um a um</h3><p>O cuidado na seleção é o que separa um café comum de um café especial.</p></figcaption>
+      </figure>
+      <figure class="h-panel" role="group" aria-roledescription="foto" aria-label="3 de 4: Madeira, grãos e calma">
+        <img src="assets/linha-chocolate.webp" alt="Linha Chocolate com grãos, chocolate e espresso sobre mesa de madeira escura" loading="lazy" draggable="false">
+        <figcaption class="h-cap"><p class="eyebrow">A mesa</p><h3>Madeira, grãos e calma</h3><p>O ritual mineiro: café passado na hora, sem pressa.</p></figcaption>
+      </figure>
+      <figure class="h-panel" role="group" aria-roledescription="foto" aria-label="4 de 4: Onde tudo se encontra">
+        <img src="assets/galeria-xicara.webp" alt="Xícara de vidro com latte art e vapor, sobre pedestal dourado" loading="lazy" draggable="false">
+        <figcaption class="h-cap"><p class="eyebrow">A xícara</p><h3>Onde tudo se encontra</h3><p>Sabor, aroma e tradição — servidos na sua mesa.</p></figcaption>
+      </figure>
+    </div>
+  </div>
+  <div class="h-controls">
+    <div class="h-meta">
+      <p class="h-counter" id="hCounter" aria-hidden="true">01 <span>/ 04</span></p>
+      <div class="h-dots" id="hDots" role="group" aria-label="Escolher foto da galeria">
+        <button type="button" class="h-dot is-active" data-slide="0" aria-label="Ir para a foto 1: As montanhas do Sul de Minas" aria-current="true"><i></i></button>
+        <button type="button" class="h-dot" data-slide="1" aria-label="Ir para a foto 2: Grãos escolhidos um a um"><i></i></button>
+        <button type="button" class="h-dot" data-slide="2" aria-label="Ir para a foto 3: Madeira, grãos e calma"><i></i></button>
+        <button type="button" class="h-dot" data-slide="3" aria-label="Ir para a foto 4: Onde tudo se encontra"><i></i></button>
+      </div>
+    </div>
+    <div class="h-buttons">
+      <button type="button" class="h-btn h-btn-prev" id="hPrev" aria-label="Foto anterior">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+      </button>
+      <button type="button" class="h-btn h-btn-next" id="hNext" aria-label="Próxima foto">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+      </button>
+    </div>
+  </div>
+  <p class="h-live" id="hLive" aria-live="polite"></p>
+  <div class="galeria-foot"></div>
+</section>
+
+<!-- 5 · INSTAGRAM -->
+<section class="insta section-pad" id="instagram">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow">No Instagram</p>
+      <h2 data-split>Acompanhe o <em>@cafemontelia</em></h2>
+      <p>Novidades, bastidores e o café mineiro de perto. Toque em uma foto para ver a publicação original.</p>
+    </div>
+    <div class="insta-grid">
+      <a class="insta-post reveal" href="https://www.instagram.com/p/DhJp8DHJiEj/" target="_blank" rel="noopener" aria-label="Ver publicação do Café Montélia no Instagram">
+        <img src="assets/post-xicara.jpg" alt="Xícara de café com latte art sobre pedestal dourado" loading="lazy">
+        <figcaption><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg>@cafemontelia</figcaption>
+      </a>
+      <a class="insta-post reveal" href="https://www.instagram.com/p/DhDNLUzJ392/" target="_blank" rel="noopener" aria-label="Ver o catálogo comercial do Café Montélia no Instagram">
+        <img src="assets/post-catalogo.jpg" alt="Linha Chocolate com grãos de café e chocolate sobre madeira" loading="lazy">
+        <figcaption><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg>Catálogo comercial</figcaption>
+      </a>
+      <a class="insta-post reveal" href="https://www.instagram.com/p/DhDKhzXHvXa/" target="_blank" rel="noopener" aria-label="Ver a primeira edição do Café Montélia no Instagram">
+        <img src="assets/post-gourmet.jpg" alt="Linha Gourmet com cerejas de café e xícara com latte art" loading="lazy">
+        <figcaption><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg>Primeira edição</figcaption>
+      </a>
+      <a class="insta-post reveal" href="https://www.instagram.com/p/DhIzf9rHx-B/" target="_blank" rel="noopener" aria-label="Ver publicação sobre qualidade do café no Instagram">
+        <img src="assets/galeria-graos.jpg" alt="Grãos de café derramando de saca de juta" loading="lazy">
+        <figcaption><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg>Do grão à xícara</figcaption>
+      </a>
+      <a class="insta-post reveal" href="https://www.instagram.com/p/DgvsgimplHq/" target="_blank" rel="noopener" aria-label="Ver publicação sobre a origem do Café Montélia no Instagram">
+        <img src="assets/post-montanhas.jpg" alt="Xícara de café diante das montanhas do Sul de Minas" loading="lazy">
+        <figcaption><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg>Tudo começa com um grão</figcaption>
+      </a>
+      <a class="insta-post reveal" href="https://www.instagram.com/p/Dg0VNbWJXZa/" target="_blank" rel="noopener" aria-label="Ver publicação do Café Montélia no Instagram">
+        <img src="assets/post-vapor.jpg" alt="Vapor subindo da xícara com grãos e gelo flutuando" loading="lazy">
+        <figcaption><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg>Café passado na hora</figcaption>
+      </a>
+    </div>
+    <div class="insta-cta reveal">
+      <a class="btn btn-ghost magnetic" href="https://www.instagram.com/cafemontelia" target="_blank" rel="noopener">Seguir @cafemontelia</a>
+    </div>
+  </div>
+</section>
+
+<!-- 6 · PEDIDOS -->
+<section class="pedidos section-pad" id="pedidos">
+  <svg class="ribbons" viewBox="0 0 1440 900" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M-80,700 C320,560 560,800 900,650 S1340,450 1540,540" fill="none" stroke="#d4af5f" stroke-width="1.6" opacity=".55"/>
+    <path d="M-80,160 C360,70 640,280 980,160 S1360,30 1540,100" fill="none" stroke="#d4af5f" stroke-width="1.2" opacity=".4"/>
+  </svg>
+  <div class="wrap pedidos-inner">
+    <p class="eyebrow reveal">Pedidos</p>
+    <h2 data-split>Peça o seu Montélia <em>pelo WhatsApp</em></h2>
+    <p class="reveal">Conte pra gente qual linha você quer — Chocolate ou Gourmet, 250g ou 500g — e combinamos o seu pedido direto na conversa.</p>
+    <div class="pedidos-cards">
+      <article class="pedido-card reveal">
+        <h3>Para a sua casa</h3>
+        <p>Varejo para quem ama café de verdade: o Montélia na sua mesa, no café da manhã e na pausa da tarde.</p>
+      </article>
+      <article class="pedido-card reveal">
+        <h3>Para o seu negócio</h3>
+        <p>Revenda para cafeterias, empórios, comerciantes e revendedores. Seja um parceiro comercial Montélia.</p>
+      </article>
+    </div>
+    <a class="btn btn-gold magnetic reveal" href="https://wa.me/5535999085623?text=Ol%C3%A1!%20Quero%20fazer%20um%20pedido%20do%20Caf%C3%A9%20Mont%C3%A9lia." target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.48-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.14-.13.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.38-.02-.53-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.11 3.22 5.1 4.51.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.58-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35ZM12.04 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.83 9.83 0 0 1 6.99 2.9 9.83 9.83 0 0 1 2.9 7c0 5.45-4.45 9.87-9.9 9.87Zm8.42-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.48-8.41Z"/></svg>
+      Fazer meu pedido
+    </a>
+    <p class="pedidos-phone reveal">WhatsApp <b>(35) 99908-5623</b> · Varejo e revenda</p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <a class="brand" href="#inicio" aria-label="Montélia — Cafés de Origem">
+      <img src="assets/logo-montelia.jpg" alt="Logo Montélia" width="44" height="44" loading="lazy">
+      <span><b>MONTÉLIA</b><small>CAFÉS DE ORIGEM</small></span>
+    </a>
+    <nav aria-label="Links do rodapé">
+      <a href="#linhas">As linhas</a>
+      <a href="#origem">Origem</a>
+      <a href="https://www.instagram.com/cafemontelia" target="_blank" rel="noopener">Instagram @cafemontelia</a>
+      <a href="https://wa.me/5535999085623" target="_blank" rel="noopener">WhatsApp (35) 99908-5623</a>
+    </nav>
+    <small>Montélia — Cafés de Origem · Cafés especiais do Sul de Minas. Sabor, aroma e tradição mineira. Varejo e revenda pelo WhatsApp.</small>
+  </div>
+</footer>
+
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js"></script>
+<script>
+/* Hero filme scrollytelling: quadros WebP do vídeo da xícara de cerâmica
+   ancorada na mesa (plantação ao amanhecer → café caindo → fundo vira café
+   verde/madeira → xícara cheia com vapor) desenhados em canvas pinado,
+   scrub pela rolagem nos dois sentidos com lerp e crossfade entre quadros
+   vizinhos. Todos os quadros são carregados e decodificados antes de
+   liberar a rolagem, para nenhum beat ser pulado e nenhum decode travar
+   a rolagem no meio. */
+document.addEventListener("DOMContentLoaded", function(){
+  "use strict";
+  var section = document.getElementById("inicio");
+  var stage = document.getElementById("storyStage");
+  var canvas = document.getElementById("storyCanvas");
+  var bands = [1,2,3,4].map(function(i){ return document.getElementById("band" + i); });
+  var dots = Array.prototype.slice.call(document.querySelectorAll(".story-progress i"));
+  var hint = document.getElementById("scrollHint");
+  var splash = document.getElementById("filmSplash");
+  var splashBar = document.getElementById("splashBar");
+  var splashText = document.getElementById("splashText");
+  if(!section || !stage || !canvas) return;
+
+  function clamp01(v){ return Math.max(0, Math.min(1, v)); }
+  function smooth(a, b, x){ var t = clamp01((x - a) / (b - a)); return t * t * (3 - 2 * t); }
+  function envelope(p, a, b, c, d){ return smooth(a, b, p) * (1 - smooth(c, d, p)); }
+  function lerp(a, b, t){ return a + (b - a) * t; }
+
+  /* o CTA da cena final só entra no DOM quando a xícara está cheia:
+     nenhum controle invisível esperando na página */
+  var ctaMounted = false;
+  function mountCta(){
+    if(ctaMounted) return;
+    ctaMounted = true;
+    var t = document.getElementById("band4Cta");
+    if(t && t.content){
+      var node = t.content.cloneNode(true);
+      var link = node.querySelector("a");
+      if(link) link.addEventListener("click", function(e){
+        var target = document.getElementById("linhas");
+        if(!target) return;
+        e.preventDefault();
+        target.scrollIntoView({ behavior: "smooth" });
+      });
+      t.parentNode.insertBefore(node, t);
+    }
+  }
+
+  if(window.matchMedia("(prefers-reduced-motion: reduce)").matches){
+    mountCta();
+    document.documentElement.classList.add("story-static");
+    return;
+  }
+
+  document.documentElement.classList.add("film-on");
+  var TOTAL = 100;
+  var SET = window.innerWidth <= 820 ? "film-m" : "film-d";
+  var frames = new Array(TOTAL);
+  var loaded = 0, errors = 0, ready = false;
+  var target = 0, current = 0, rafId = null, lastTime = 0, inView = true;
+  var isMobile = window.innerWidth <= 820;
+  var ctx = canvas.getContext("2d");
+  var blurCanvas = document.createElement("canvas");
+  blurCanvas.width = 128; blurCanvas.height = 72;
+  var blurCtx = blurCanvas.getContext("2d");
+
+  /* trava a rolagem só para quem chega no topo: nenhum beat é pulado */
+  var locked = false;
+  if(window.scrollY < 40){
+    document.documentElement.classList.add("film-loading");
+    locked = true;
+  }
+  function unlock(){
+    if(locked){ document.documentElement.classList.remove("film-loading"); locked = false; }
+  }
+  var releaseTimer = setTimeout(release, 14000);
+  function release(){
+    if(ready) return;
+    ready = true;
+    clearTimeout(releaseTimer);
+    unlock();
+    if(splash) splash.classList.add("done");
+    measure(); updateTarget();
+    current = target;
+    resize(); kick();
+  }
+  function failStatic(){
+    clearTimeout(releaseTimer);
+    unlock();
+    mountCta();
+    document.documentElement.classList.remove("film-on");
+    document.documentElement.classList.add("story-static");
+  }
+  function onProgress(){
+    if(splashBar) splashBar.style.transform = "scaleX(" + (loaded / TOTAL) + ")";
+    if(splashText) splashText.textContent = "Preparando a xícara… " + Math.round(loaded / TOTAL * 100) + "%";
+    if(loaded >= TOTAL){
+      if(errors > TOTAL * 0.2) failStatic();
+      else release();
+    }
+  }
+  for(var n = 0; n < TOTAL; n++){
+    (function(idx){
+      var img = new Image();
+      img.decoding = "async";
+      var done = false;
+      function finish(ok){
+        if(done) return;
+        done = true;
+        if(!ok) errors++;
+        loaded++;
+        onProgress();
+      }
+      img.onload = function(){
+        if(img.decode) img.decode().then(function(){ finish(true); }, function(){ finish(true); });
+        else finish(true);
+      };
+      img.onerror = function(){ finish(false); };
+      img.src = "assets/" + SET + "/quadro-" + String(idx + 1).padStart(3, "0") + ".webp";
+      frames[idx] = img;
+    })(n);
+  }
+
+  function frameAt(i){
+    if(frames[i] && frames[i].naturalWidth) return frames[i];
+    for(var d = 1; d < TOTAL; d++){
+      if(i - d >= 0 && frames[i - d].naturalWidth) return frames[i - d];
+      if(i + d < TOTAL && frames[i + d].naturalWidth) return frames[i + d];
+    }
+    return null;
+  }
+
+  /* recorte fixo em retrato: a xícara já nasce ancorada no centro do
+     quadro, então a janela não se move — ela inteira (com alça) fica
+     grande na largura cheia, na mesma posição do início ao fim */
+  function cropFrac(p){
+    return isMobile ? 0.62 : 0.85;
+  }
+  function fgTopFor(W, H, img, p){
+    var fgH = W * img.naturalHeight / (img.naturalWidth * cropFrac(p));
+    return H - fgH; /* faixa ancorada na base do palco, junto ao painel */
+  }
+  function drawFrame(img, p, alpha){
+    if(!img) return;
+    var W = canvas.width, H = canvas.height;
+    var iw = img.naturalWidth, ih = img.naturalHeight;
+    ctx.globalAlpha = alpha;
+    if(W / H >= 1.45){
+      /* desktop full-bleed cover, sem distorção, ancorado na base:
+         a mesa fica no rodapé e a xícara inteira nunca é cortada */
+      var s = Math.max(W / iw, H / ih), dw = iw * s, dh = ih * s;
+      ctx.drawImage(img, (W - dw) * 0.5, H - dh, dw, dh);
+    }else{
+      var fw = cropFrac(p), sw = iw * fw, sx = (iw - sw) * 0.5;
+      var fgH = W * ih / sw;
+      ctx.drawImage(img, sx, 0, sw, ih, 0, H - fgH, W, fgH);
+    }
+    ctx.globalAlpha = 1;
+  }
+  function draw(){
+    var W = canvas.width, H = canvas.height;
+    if(!W || !H) return;
+    var p = current / (TOTAL - 1);
+    var i = Math.min(TOTAL - 1, Math.floor(current)), f = current - i;
+    var img = frameAt(i);
+    if(!img) return;
+    if(W / H < 1.45){
+      /* fundo ambiente: o mesmo quadro reduzido e ampliado (desfoque barato) */
+      blurCtx.drawImage(img, 0, 0, 128, 72);
+      var s = Math.max(W / 128, H / 72);
+      ctx.globalAlpha = 1;
+      ctx.drawImage(blurCanvas, (W - 128 * s) / 2, (H - 72 * s) / 2, 128 * s, 72 * s);
+      ctx.fillStyle = "rgba(16,8,2,0.52)";
+      ctx.fillRect(0, 0, W, H);
+    }
+    drawFrame(img, p, 1);
+    if(f > 0.001 && i + 1 < TOTAL) drawFrame(frameAt(i + 1), p, f);
+    if(W / H < 1.45){
+      /* costura suave entre a faixa nítida e o fundo ambiente */
+      var top = fgTopFor(W, H, img, p);
+      var seam = Math.min(72 * (window.devicePixelRatio || 1), H * 0.22);
+      var grad = ctx.createLinearGradient(0, top, 0, top + seam);
+      grad.addColorStop(0, "rgba(12,6,1,0.5)");
+      grad.addColorStop(1, "rgba(12,6,1,0)");
+      ctx.fillStyle = grad;
+      ctx.fillRect(0, top, W, seam);
+    }
+    if(ready && !canvas.classList.contains("on")) canvas.classList.add("on");
+  }
+
+  function resize(){
+    var w = stage.clientWidth, h = stage.clientHeight;
+    if(!w || !h) return;
+    isMobile = window.innerWidth <= 820;
+    var dpr = Math.min(window.devicePixelRatio || 1, isMobile ? 1.75 : 1.5);
+    canvas.width = Math.round(w * dpr);
+    canvas.height = Math.round(h * dpr);
+    lastOps = [-1, -1, -1, -1];
+    draw();
+    applyText(current / (TOTAL - 1));
+  }
+
+  /* narrativa sincronizada aos beats do vídeo, uma frase por vez, sem
+     cruzamento: origem/plantação 0–27% · essência/café caindo e fundo
+     mudando 33–55% · experiência/café verde, xícara cheia 60–78% ·
+     Montélia/vapor e CTA 83–100% */
+  var lastOps = [-1, -1, -1, -1], lastScene = -1;
+  function applyText(p){
+    var ops = [
+      1 - smooth(0.27, 0.305, p),
+      envelope(p, 0.325, 0.36, 0.545, 0.58),
+      envelope(p, 0.60, 0.635, 0.775, 0.81),
+      smooth(0.83, 0.885, p)
+    ];
+    for(var i = 0; i < 4; i++){
+      if(Math.abs(ops[i] - lastOps[i]) < 0.004) continue;
+      lastOps[i] = ops[i];
+      var y = ((1 - ops[i]) * 26).toFixed(1);
+      bands[i].style.opacity = ops[i].toFixed(3);
+      bands[i].style.transform = isMobile
+        ? "translateY(calc(-50% + " + y + "px))"
+        : "translateY(" + y + "px)";
+      bands[i].style.pointerEvents = ops[i] > 0.6 ? "auto" : "none";
+      bands[i].style.visibility = ops[i] <= 0.01 ? "hidden" : "visible";
+    }
+    if(p > 0.80) mountCta();
+    if(hint) hint.style.opacity = (1 - clamp01(p / 0.035)).toFixed(3);
+    var sceneIdx = p < 0.315 ? 0 : p < 0.59 ? 1 : p < 0.82 ? 2 : 3;
+    if(sceneIdx !== lastScene){
+      lastScene = sceneIdx;
+      dots.forEach(function(d, i){ d.classList.toggle("on", i === sceneIdx); });
+    }
+  }
+
+  var secTop = 0, secTotal = 1;
+  function measure(){
+    secTop = section.offsetTop;
+    secTotal = Math.max(1, section.offsetHeight - window.innerHeight);
+  }
+  function updateTarget(){
+    target = clamp01((window.scrollY - secTop) / secTotal) * (TOTAL - 1);
+  }
+  function tick(now){
+    var dt = Math.min(Math.max((now - lastTime) / 1000, 0.001), 0.05);
+    lastTime = now;
+    current += (target - current) * (1 - Math.exp(-dt / 0.085));
+    if(Math.abs(target - current) < 0.002) current = target;
+    draw();
+    applyText(current / (TOTAL - 1));
+    rafId = (inView && current !== target) ? requestAnimationFrame(tick) : null;
+  }
+  function kick(){
+    if(rafId === null && inView && ready){
+      lastTime = performance.now();
+      rafId = requestAnimationFrame(tick);
+    }
+  }
+  window.addEventListener("scroll", function(){
+    if(!ready) return;
+    updateTarget();
+    kick();
+  }, { passive: true });
+  window.addEventListener("resize", function(){
+    measure();
+    if(ready){ updateTarget(); resize(); kick(); }
+  });
+  window.addEventListener("load", function(){
+    measure();
+    if(ready){ updateTarget(); resize(); }
+  });
+  if("IntersectionObserver" in window){
+    new IntersectionObserver(function(entries){
+      inView = entries[0].isIntersecting;
+      if(inView) kick();
+    }).observe(section);
+  }
+  measure();
+  resize();
+  applyText(0);
+});
+</script>
+<script>
+/* Carrossel "Do grão à xícara": navegação só por botões de ação
+   (anterior/próximo), indicadores e swipe lateral. Nenhum vínculo com a
+   rolagem vertical — a página passa pela seção normalmente. O swipe usa
+   touch-action: pan-y, então arrastar para cima/baixo continua rolando a
+   página; só o gesto lateral move o carrossel. */
+document.addEventListener("DOMContentLoaded", function(){
+  "use strict";
+  var viewport = document.getElementById("hViewport");
+  var track = document.getElementById("hTrack");
+  var prev = document.getElementById("hPrev");
+  var next = document.getElementById("hNext");
+  var counter = document.getElementById("hCounter");
+  var live = document.getElementById("hLive");
+  if(!viewport || !track || !prev || !next) return;
+  var panels = Array.prototype.slice.call(track.querySelectorAll(".h-panel"));
+  var dots = Array.prototype.slice.call(document.querySelectorAll(".h-dot"));
+  var total = panels.length;
+  if(!total) return;
+  var index = 0;
+
+  function pad(n){ return (n < 10 ? "0" : "") + n; }
+  function offsetFor(i){
+    var delta = panels[i].offsetLeft - panels[0].offsetLeft;
+    var max = Math.max(0, track.offsetWidth - viewport.clientWidth);
+    return -Math.min(delta, max);
+  }
+  function go(i, animate, announce){
+    index = ((i % total) + total) % total;
+    if(animate === false) track.classList.add("no-transition");
+    track.style.transform = "translate3d(" + offsetFor(index) + "px,0,0)";
+    if(animate === false){
+      void track.offsetWidth;
+      track.classList.remove("no-transition");
+    }
+    dots.forEach(function(dot, d){
+      var active = d === index;
+      dot.classList.toggle("is-active", active);
+      if(active) dot.setAttribute("aria-current", "true");
+      else dot.removeAttribute("aria-current");
+    });
+    if(counter) counter.innerHTML = pad(index + 1) + " <span>/ " + pad(total) + "</span>";
+    if(announce && live){
+      var title = panels[index].querySelector("h3");
+      live.textContent = "Foto " + (index + 1) + " de " + total + (title ? ": " + title.textContent : "");
+    }
+  }
+
+  prev.addEventListener("click", function(){ go(index - 1, true, true); });
+  next.addEventListener("click", function(){ go(index + 1, true, true); });
+  dots.forEach(function(dot){
+    dot.addEventListener("click", function(){
+      go(parseInt(dot.getAttribute("data-slide"), 10) || 0, true, true);
+    });
+  });
+  viewport.addEventListener("keydown", function(e){
+    if(e.key === "ArrowLeft"){ e.preventDefault(); go(index - 1, true, true); }
+    else if(e.key === "ArrowRight"){ e.preventDefault(); go(index + 1, true, true); }
+    else if(e.key === "Home"){ e.preventDefault(); go(0, true, true); }
+    else if(e.key === "End"){ e.preventDefault(); go(total - 1, true, true); }
+  });
+
+  /* swipe / arrastar lateral, com resistência nas pontas */
+  var startX = 0, startY = 0, baseOffset = 0, dragging = false, pointerId = null;
+  viewport.addEventListener("pointerdown", function(e){
+    if(pointerId !== null) return;
+    if(e.pointerType === "mouse" && e.button !== 0) return;
+    pointerId = e.pointerId;
+    startX = e.clientX; startY = e.clientY;
+    baseOffset = offsetFor(index);
+    dragging = false;
+  });
+  viewport.addEventListener("pointermove", function(e){
+    if(e.pointerId !== pointerId) return;
+    var dx = e.clientX - startX, dy = e.clientY - startY;
+    if(!dragging){
+      if(Math.abs(dx) < 10 || Math.abs(dx) <= Math.abs(dy)) return;
+      dragging = true;
+      viewport.classList.add("is-dragging");
+      track.classList.add("no-transition");
+      try{ viewport.setPointerCapture(pointerId); }catch(err){}
+    }
+    var min = offsetFor(total - 1), offset = baseOffset + dx;
+    if(offset > 0) offset = offset * 0.35;
+    else if(offset < min) offset = min + (offset - min) * 0.35;
+    track.style.transform = "translate3d(" + offset + "px,0,0)";
+  });
+  function endDrag(e, cancelled){
+    if(e.pointerId !== pointerId) return;
+    var dx = e.clientX - startX;
+    pointerId = null;
+    if(!dragging) return;
+    dragging = false;
+    viewport.classList.remove("is-dragging");
+    track.classList.remove("no-transition");
+    if(!cancelled && dx <= -56) go(index + 1, true, true);
+    else if(!cancelled && dx >= 56) go(index - 1, true, true);
+    else go(index, true, false);
+  }
+  viewport.addEventListener("pointerup", function(e){ endDrag(e, false); });
+  viewport.addEventListener("pointercancel", function(e){ endDrag(e, true); });
+
+  var resizeRaf = null;
+  window.addEventListener("resize", function(){
+    if(resizeRaf) cancelAnimationFrame(resizeRaf);
+    resizeRaf = requestAnimationFrame(function(){ go(index, false, false); });
+  });
+
+  go(0, false, false);
+});
+</script>
+<script>
+document.addEventListener("DOMContentLoaded", function(){
+  "use strict";
+  var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var finePointer = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+  var hasGsap = typeof window.gsap !== "undefined";
+
+  /* word split with mask */
+  document.querySelectorAll("[data-split]").forEach(function(el){
+    var walk = function(node){
+      Array.prototype.slice.call(node.childNodes).forEach(function(child){
+        if(child.nodeType === 3){
+          var frag = document.createDocumentFragment();
+          child.textContent.split(/(\s+)/).forEach(function(part){
+            if(!part) return;
+            if(/^\s+$/.test(part)){ frag.appendChild(document.createTextNode(" ")); return; }
+            var mask = document.createElement("span"); mask.className = "w-mask";
+            var inner = document.createElement("span"); inner.className = "w-inner";
+            inner.textContent = part; mask.appendChild(inner); frag.appendChild(mask);
+          });
+          node.replaceChild(frag, child);
+        } else if(child.nodeType === 1){ walk(child); }
+      });
+    };
+    walk(el);
+  });
+
+  if(!hasGsap || reduced){
+    document.querySelectorAll(".reveal").forEach(function(el){ el.style.opacity = 1; });
+    return;
+  }
+  gsap.registerPlugin(ScrollTrigger);
+
+  /* Lenis só com mouse: no toque a rolagem é nativa e o loop dele só
+     competiria com o scrub do filme */
+  var lenis = null;
+  if(finePointer && typeof window.Lenis !== "undefined"){
+    lenis = new Lenis({ duration: 1.15, smoothWheel: true });
+    lenis.on("scroll", ScrollTrigger.update);
+    gsap.ticker.add(function(time){ lenis.raf(time * 1000); });
+    gsap.ticker.lagSmoothing(0);
+  }
+  document.querySelectorAll('a[href^="#"]').forEach(function(a){
+    a.addEventListener("click", function(e){
+      var target = document.querySelector(a.getAttribute("href"));
+      if(!target) return;
+      e.preventDefault();
+      if(lenis){ lenis.scrollTo(target, { offset: -84 }); }
+      else{ target.scrollIntoView({ behavior: "smooth" }); }
+    });
+  });
+
+  /* section word reveals */
+  document.querySelectorAll("[data-split]").forEach(function(el){
+    gsap.fromTo(el.querySelectorAll(".w-inner"), { yPercent: 115 },
+      { yPercent: 0, duration: 0.95, ease: "power4.out", stagger: 0.055,
+        scrollTrigger: { trigger: el, start: "top 86%" } });
+  });
+
+  /* generic reveals */
+  document.querySelectorAll(".reveal").forEach(function(el){
+    gsap.fromTo(el, { y: 46, opacity: 0 },
+      { y: 0, opacity: 1, duration: 0.95, ease: "power3.out",
+        scrollTrigger: { trigger: el, start: "top 88%" } });
+  });
+
+  /* essence image parallax */
+  gsap.fromTo("#essenceImg", { yPercent: -9 }, { yPercent: 0, ease: "none",
+    scrollTrigger: { trigger: "#essenceFigure", start: "top bottom", end: "bottom top", scrub: true } });
+  gsap.fromTo("#essenceFigure", { scale: 0.965 }, { scale: 1, ease: "none",
+    scrollTrigger: { trigger: "#essenceFigure", start: "top 92%", end: "top 38%", scrub: true } });
+
+  /* 3D tilt on product cards */
+  if(finePointer){
+    document.querySelectorAll(".tilt").forEach(function(card){
+      card.addEventListener("mousemove", function(e){
+        var r = card.getBoundingClientRect();
+        var px = (e.clientX - r.left) / r.width - 0.5;
+        var py = (e.clientY - r.top) / r.height - 0.5;
+        gsap.to(card, { rotationY: px * 7, rotationX: py * -7, transformPerspective: 1200,
+          duration: 0.5, ease: "power2.out" });
+      });
+      card.addEventListener("mouseleave", function(){
+        gsap.to(card, { rotationY: 0, rotationX: 0, duration: 0.8, ease: "elastic.out(1,0.55)" });
+      });
+    });
+
+    /* magnetic buttons */
+    document.querySelectorAll(".magnetic").forEach(function(btn){
+      btn.addEventListener("mousemove", function(e){
+        var r = btn.getBoundingClientRect();
+        gsap.to(btn, { x: (e.clientX - r.left - r.width / 2) * 0.28,
+          y: (e.clientY - r.top - r.height / 2) * 0.34, duration: 0.4, ease: "power3.out" });
+      });
+      btn.addEventListener("mouseleave", function(){
+        gsap.to(btn, { x: 0, y: 0, duration: 0.7, ease: "elastic.out(1,0.45)" });
+      });
+    });
+
+    /* golden cursor */
+    var dot = document.querySelector(".cursor-dot");
+    var ring = document.querySelector(".cursor-ring");
+    var dx = gsap.quickTo(dot, "x", { duration: 0.12, ease: "power3.out" });
+    var dy = gsap.quickTo(dot, "y", { duration: 0.12, ease: "power3.out" });
+    var rx = gsap.quickTo(ring, "x", { duration: 0.42, ease: "power3.out" });
+    var ry = gsap.quickTo(ring, "y", { duration: 0.42, ease: "power3.out" });
+    window.addEventListener("mousemove", function(e){ dx(e.clientX); dy(e.clientY); rx(e.clientX); ry(e.clientY); });
+    document.querySelectorAll("a, button, .tilt").forEach(function(el){
+      el.addEventListener("mouseenter", function(){ ring.classList.add("is-hover"); });
+      el.addEventListener("mouseleave", function(){ ring.classList.remove("is-hover"); });
+    });
+  }
+
+  window.addEventListener("load", function(){ ScrollTrigger.refresh(); });
+});
+</script>
+</body>
+</html>
