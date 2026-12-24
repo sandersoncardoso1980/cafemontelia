@@ -1,9 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- TODO: sem dominio ainda. Ao publicar, trocar o loc relativo abaixo
-     pela URL absoluta da home (ex.: https://SEU-DOMINIO/) e o og:image
-     relativo do index.html pela URL absoluta no mesmo dominio. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>/</loc>
+    <loc>https://cafeteria.alquimia-digital.workers.dev/</loc>
   </url>
 </urlset>
