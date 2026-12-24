@@ -1,5 +1,5 @@
-name = "cafemontelia"
-compatibility_date = "2026-12-21"
+name = "cafeteria"
+compatibility_date = "2026-12-24"
 
 [assets]
 directory = "."

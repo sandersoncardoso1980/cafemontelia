@@ -3,22 +3,19 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>Montélia — Cafés de Origem | Café especial do Sul de Minas</title>
-<meta name="description" content="Café Montélia: cafés especiais do Sul de Minas. Sabor, aroma e tradição mineira nas linhas Chocolate e Gourmet, em embalagens de 250g e 500g. Varejo e revenda pelo WhatsApp.">
+<title>Orvalho — Cafés de Altitude | Marca fictícia de demonstração</title>
+<meta name="description" content="Orvalho — Cafés de Altitude: marca fictícia criada para demonstração. Cafés especiais de altitude nas torras Cacau e Reserva, em embalagens de 250g e 500g. Produtos e valores ilustrativos.">
 <meta name="theme-color" content="#123524">
+<link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" href="favicon.png">
-<link rel="apple-touch-icon" href="favicon.png">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://cafemontelia.alquimia-digital.workers.dev/">
-<meta property="og:locale" content="pt_BR">
-<link rel="canonical" href="https://cafemontelia.alquimia-digital.workers.dev/">
-<meta property="og:title" content="Montélia — Cafés de Origem">
-<meta property="og:description" content="A essência das montanhas em cada xícara. Cafés especiais do Sul de Minas — varejo e revenda pelo WhatsApp.">
-<meta property="og:image" content="https://cafemontelia.alquimia-digital.workers.dev/assets/og-montelia.jpg">
+<meta property="og:title" content="Orvalho — Cafés de Altitude (demonstração)">
+<meta property="og:description" content="O café que acorda com a serra. Marca fictícia de demonstração: torras Cacau e Reserva, do alto da serra para a sua mesa.">
+<meta property="og:image" content="og-orvalho.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://cafemontelia.alquimia-digital.workers.dev/assets/og-montelia.jpg">
+<meta name="twitter:image" content="og-orvalho.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
@@ -139,7 +136,7 @@ section{position:relative}
 </head>
 <body>
 <style>
-/* ---------- linhas ---------- */
+/* ---------- torras ---------- */
 .linhas{background:radial-gradient(900px 560px at 100% 0%,rgba(232,207,154,.55),transparent 60%),var(--cream-2)}
 .linhas-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;perspective:1400px}
 .line-card{position:relative;border-radius:36px;overflow:hidden;background:var(--off);border:1px solid rgba(169,118,31,.3);box-shadow:0 34px 64px -30px rgba(74,44,23,.45);transform-style:preserve-3d;will-change:transform}
@@ -202,15 +199,16 @@ section{position:relative}
 .h-live{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .galeria-foot{height:clamp(44px,6vw,72px)}
 
-/* ---------- instagram ---------- */
-.insta{background:var(--cream-2)}
-.insta-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.insta-post{position:relative;border-radius:26px;overflow:hidden;aspect-ratio:1;box-shadow:0 24px 44px -24px rgba(74,44,23,.45)}
-.insta-post img{width:100%;height:100%;object-fit:cover;transition:transform 1s cubic-bezier(.2,.7,.2,1)}
-.insta-post:hover img{transform:scale(1.07)}
-.insta-post figcaption{position:absolute;inset:auto 0 0;padding:44px 20px 18px;color:#fdf6e3;font-weight:600;font-size:.95rem;background:linear-gradient(180deg,transparent,rgba(26,15,5,.78));display:flex;align-items:center;gap:10px}
-.insta-post figcaption svg{width:20px;height:20px;flex:none}
-.insta-cta{display:flex;justify-content:center;margin-top:44px}
+/* ---------- rituais ---------- */
+.rituais{background:var(--cream-2)}
+.rituais-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.ritual-card{position:relative;border-radius:26px;overflow:hidden;aspect-ratio:1;box-shadow:0 24px 44px -24px rgba(74,44,23,.45)}
+.ritual-card img{width:100%;height:100%;object-fit:cover;transition:transform 1s cubic-bezier(.2,.7,.2,1)}
+.ritual-card:hover img{transform:scale(1.07)}
+.ritual-card figcaption{position:absolute;inset:auto 0 0;padding:44px 20px 18px;color:#fdf6e3;background:linear-gradient(180deg,transparent,rgba(26,15,5,.8))}
+.ritual-card figcaption b{display:block;font-family:"Cormorant Garamond",Georgia,serif;font-size:1.3rem;font-weight:600;line-height:1.1}
+.ritual-card figcaption span{font-size:.88rem;opacity:.9;line-height:1.45;display:block;margin-top:4px}
+.rituais-cta{display:flex;justify-content:center;margin-top:44px}
 
 /* ---------- pedidos ---------- */
 .pedidos{background:radial-gradient(1000px 620px at 50% -10%,rgba(212,175,95,.32),transparent 60%),linear-gradient(180deg,var(--green-2),var(--green) 55%,#0c2718);color:#f3e8cf;overflow:hidden}
@@ -254,7 +252,7 @@ footer{background:#0c2718;color:#d9c9a3;padding:54px 0 calc(40px + max(env(safe-
   .brand b{font-size:1.05rem;letter-spacing:.1em;white-space:nowrap}
   .btn-nav{padding:11px 16px;white-space:nowrap;flex:none}
   .btn-nav .btn-long{display:none}
-  .insta-grid{grid-template-columns:repeat(2,1fr);gap:12px}
+  .rituais-grid{grid-template-columns:repeat(2,1fr);gap:12px}
   .hero-ctas .btn{flex:1 1 100%}
   .sizes-strip{flex-direction:column;align-items:flex-start}
   .line-body{padding:28px 24px 32px}
@@ -272,7 +270,7 @@ footer{background:#0c2718;color:#d9c9a3;padding:54px 0 calc(40px + max(env(safe-
 }
 @media(max-width:400px){
   .brand small{display:none}
-  .insta-post figcaption{font-size:.82rem;padding:36px 14px 14px}
+  .ritual-card figcaption{font-size:.82rem;padding:36px 14px 14px}
 }
 
 @media(max-width:820px){
@@ -317,17 +315,17 @@ footer{background:#0c2718;color:#d9c9a3;padding:54px 0 calc(40px + max(env(safe-
 
 <header>
   <div class="nav">
-    <a class="brand" href="#inicio" aria-label="Montélia — Cafés de Origem, voltar ao início">
-      <img src="assets/logo-montelia.jpg" alt="Logo Montélia — Cafés de Origem" width="44" height="44">
-      <span><b>MONTÉLIA</b><small>CAFÉS DE ORIGEM</small></span>
+    <a class="brand" href="#inicio" aria-label="Orvalho — Cafés de Altitude, voltar ao início">
+      <img src="assets/logo-orvalho.svg" alt="Logo Orvalho — serra e gotas de orvalho em selo verde e dourado" width="44" height="44">
+      <span><b>ORVALHO</b><small>CAFÉS DE ALTITUDE</small></span>
     </a>
     <nav class="nav-links" aria-label="Navegação principal">
       <a href="#essencia">Essência</a>
-      <a href="#linhas">As linhas</a>
+      <a href="#linhas">As torras</a>
       <a href="#origem">Origem</a>
-      <a href="#instagram">Instagram</a>
+      <a href="#rituais">Rituais</a>
     </nav>
-    <a class="btn btn-wa btn-nav magnetic" href="https://wa.me/5535999085623?text=Ol%C3%A1!%20Quero%20conhecer%20os%20caf%C3%A9s%20Mont%C3%A9lia." target="_blank" rel="noopener">
+    <a class="btn btn-wa btn-nav magnetic" href="https://wa.me/5531991222846?text=Ol%C3%A1!%20Vi%20a%20demonstra%C3%A7%C3%A3o%20da%20Orvalho%20e%20quero%20conhecer%20os%20caf%C3%A9s." target="_blank" rel="noopener">
       <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.48-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.14-.13.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.38-.02-.53-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.11 3.22 5.1 4.51.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.58-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35ZM12.04 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.83 9.83 0 0 1 6.99 2.9 9.83 9.83 0 0 1 2.9 7c0 5.45-4.45 9.87-9.9 9.87Zm8.42-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.48-8.41Z"/></svg>
       <span><span class="btn-long">Pedir no </span>WhatsApp</span>
     </a>
@@ -335,11 +333,11 @@ footer{background:#0c2718;color:#d9c9a3;padding:54px 0 calc(40px + max(env(safe-
 </header>
 
 <main>
-<!-- 1 · HERO FILME SCROLLYTELLING: a xícara de cerâmica Montélia ancorada na mesa; o mundo ao redor dela muda com a rolagem -->
-<section class="story" id="inicio" aria-label="Montélia — Cafés de Origem: a xícara de cerâmica sobre a mesa de madeira diante da plantação de café ao amanhecer; conforme a rolagem, o café cai na xícara, o fundo se transforma em um café verde e acolhedor e a bebida pronta surge com vapor">
+<!-- 1 · HERO FILME SCROLLYTELLING: a xícara de cerâmica Orvalho ancorada na mesa; o mundo ao redor dela muda com a rolagem -->
+<section class="story" id="inicio" aria-label="Orvalho — Cafés de Altitude: a xícara de cerâmica sobre a mesa de madeira diante da plantação de café ao amanhecer; conforme a rolagem, o café cai na xícara, o fundo se transforma em um café verde e acolhedor e a bebida pronta surge com vapor">
   <div class="story-sticky">
     <div class="story-stage" id="storyStage">
-      <img class="story-fallback" src="assets/poster-hero.webp" alt="Xícara de cerâmica Montélia sobre mesa de madeira, diante de uma plantação de café brasileira ao amanhecer">
+      <img class="story-fallback" src="assets/film-poster.webp" alt="Xícara de cerâmica Orvalho sobre mesa de madeira, diante de uma plantação de café na serra ao amanhecer">
       <canvas class="story-canvas" id="storyCanvas" aria-hidden="true"></canvas>
       <div class="story-scrim" aria-hidden="true"></div>
       <div class="story-vignette" aria-hidden="true"></div>
@@ -348,32 +346,32 @@ footer{background:#0c2718;color:#d9c9a3;padding:54px 0 calc(40px + max(env(safe-
     </div>
     <div class="story-panel" id="storyPanel">
       <div class="story-band story-band-1" id="band1">
-        <p class="eyebrow">A origem</p>
-        <h1>Há uma origem em cada <em>grande café.</em></h1>
-        <p class="hero-sub">Dos melhores cenários da natureza nasce uma experiência que merece ser apreciada.</p>
+        <p class="eyebrow">A serra ao amanhecer</p>
+        <h1>Antes do sol, o orvalho. Depois, <em>o café.</em></h1>
+        <p class="hero-sub">No alto da serra, a manhã começa com névoa sobre o cafezal — e termina na sua xícara.</p>
       </div>
       <div class="story-band story-band-2" id="band2">
-        <p class="eyebrow">A essência</p>
-        <h2>Não é apenas café. É uma <em>experiência.</em></h2>
-        <p class="hero-sub">Aroma envolvente, sabor marcante e o cuidado de uma verdadeira cultura de origem.</p>
+        <p class="eyebrow">A torra</p>
+        <h2>Não é só café. É o ritual <em>da manhã.</em></h2>
+        <p class="hero-sub">Grãos de altitude, torra em pequenos lotes e aquele perfume que acorda a casa inteira.</p>
       </div>
       <div class="story-band story-band-3" id="band3">
-        <p class="eyebrow">A experiência</p>
-        <h2>Seu momento merece algo <em>extraordinário.</em></h2>
-        <p class="hero-sub">Permita-se desacelerar. Sinta o aroma. Aproveite cada instante.</p>
+        <p class="eyebrow">O momento</p>
+        <h2>Desacelere. O vapor <em>já subiu.</em></h2>
+        <p class="hero-sub">Sente-se, respire fundo e deixe a primeira xícara ditar o ritmo do dia.</p>
       </div>
       <div class="story-band story-band-4" id="band4">
-        <p class="eyebrow">Linhas Chocolate e Gourmet</p>
-        <h2>Montélia. <em>Cafés de origem.</em></h2>
-        <p class="hero-sub">Descubra o prazer de um café que transforma momentos.</p>
+        <p class="eyebrow">Torras Cacau e Reserva</p>
+        <h2>Orvalho. <em>Cafés de altitude.</em></h2>
+        <p class="hero-sub">O café que acorda com a serra — e acorda você junto.</p>
         <div class="hero-ctas">
-          <template id="band4Cta"><a class="btn btn-gold" href="#linhas">CONHEÇA NOSSOS CAFÉS</a></template><noscript><a class="btn btn-gold" href="#linhas">CONHEÇA NOSSOS CAFÉS</a></noscript>
+          <template id="band4Cta"><a class="btn btn-gold" href="#linhas">CONHEÇA OS CAFÉS</a></template><noscript><a class="btn btn-gold" href="#linhas">CONHEÇA OS CAFÉS</a></noscript>
         </div>
       </div>
     </div>
     <div class="film-splash" id="filmSplash" aria-hidden="true">
-      <img src="assets/logo-montelia.jpg" alt="">
-      <p class="splash-name">MONTÉLIA</p>
+      <img src="assets/logo-orvalho.svg" alt="">
+      <p class="splash-name">ORVALHO</p>
       <div class="splash-bar"><i id="splashBar"></i></div>
       <p id="splashText">Preparando a xícara… 0%</p>
     </div>
@@ -384,73 +382,73 @@ footer{background:#0c2718;color:#d9c9a3;padding:54px 0 calc(40px + max(env(safe-
 <section class="essence section-pad" id="essencia">
   <div class="wrap">
     <figure class="essence-figure" id="essenceFigure">
-      <img id="essenceImg" src="assets/essencia-mesa.webp" alt="Mesa de madeira com saca de juta cheia de grãos de café e uma xícara fumegante, diante das montanhas do Sul de Minas ao amanhecer">
+      <img id="essenceImg" src="assets/origem-mesa.webp" alt="Mesa de madeira com saca de juta cheia de grãos de café e uma xícara fumegante, diante das montanhas da serra ao amanhecer">
       <figcaption class="essence-quote">
-        <p class="eyebrow">A essência Montélia</p>
-        <h2 data-split>A essência das montanhas em <em>cada xícara.</em></h2>
+        <p class="eyebrow">A essência Orvalho</p>
+        <h2 data-split>A névoa da serra em <em>cada xícara.</em></h2>
       </figcaption>
     </figure>
     <div class="essence-cols">
       <article class="essence-card reveal">
-        <p class="num">01 · ORIGEM</p>
-        <h3>Direto do Sul de Minas</h3>
-        <p>Uma das regiões cafeeiras mais respeitadas do Brasil é o ponto de partida de cada lote Montélia — altitude, clima e tradição que se percebem no aroma.</p>
+        <p class="num">01 · ALTITUDE</p>
+        <h3>Colheita no alto da serra</h3>
+        <p>Os cafezais da Orvalho crescem onde a névoa dorme: noites frias e manhãs de orvalho que amadurecem o grão devagar, concentrando doçura.</p>
       </article>
       <article class="essence-card reveal">
-        <p class="num">02 · CUIDADO</p>
-        <h3>Qualidade desde o grão</h3>
-        <p>A qualidade de um café especial começa muito antes da xícara: está na origem, no cultivo e na seleção dos grãos, com cuidado em cada etapa.</p>
+        <p class="num">02 · SELEÇÃO</p>
+        <h3>Só cereja madura</h3>
+        <p>Cada lote passa por seleção grão a grão antes da torra. O que não está no ponto, não entra no pacote — simples assim.</p>
       </article>
       <article class="essence-card reveal">
-        <p class="num">03 · TRADIÇÃO</p>
-        <h3>Sabor com história</h3>
-        <p>Sabor, aroma e tradição mineira em cada preparo — o café passado com calma, do jeito que a mesa mineira sempre pediu.</p>
+        <p class="num">03 · TORRA</p>
+        <h3>Pequenos lotes, ponto certo</h3>
+        <p>Torramos em pequenos lotes para cada perfil revelar o que tem de melhor: doçura, aroma e uma xícara limpa do primeiro ao último gole.</p>
       </article>
     </div>
   </div>
 </section>
 
-<!-- 3 · AS LINHAS -->
+<!-- 3 · AS TORRAS -->
 <section class="linhas section-pad" id="linhas">
   <div class="wrap">
     <div class="sec-head reveal">
       <p class="eyebrow">As linhas</p>
-      <h2 data-split>Duas linhas, <em>uma experiência</em> Montélia</h2>
-      <p>Café torrado e moído em embalagens de 250g e 500g, para o dia a dia em casa ou para abastecer o seu negócio. Escolha a sua e peça pelo WhatsApp.</p>
+      <h2 data-split>Duas torras, <em>um amanhecer</em> Orvalho</h2>
+      <p>Café torrado e moído em embalagens de 250g e 500g, para a sua casa ou para o seu negócio. Escolha a sua torra e peça pelo WhatsApp.</p>
     </div>
 
     <div class="linhas-grid">
       <article class="line-card tilt reveal">
         <div class="line-media">
-          <img src="assets/linha-chocolate.webp" alt="Embalagem marrom da Linha Chocolate sobre mesa de madeira, com grãos de café, pedaços de chocolate e uma xícara de espresso fumegante" loading="lazy">
-          <span class="line-tag">Linha Chocolate</span>
+          <img src="assets/linha-cacau.webp" alt="Embalagem marrom da Torra Cacau sobre mesa de madeira, com grãos de café, pedaços de chocolate e uma xícara de espresso fumegante" loading="lazy">
+          <span class="line-tag">Torra Cacau</span>
         </div>
         <div class="line-body">
-          <h3>Torra de <em>Chocolate</em></h3>
-          <p>Aroma equilibrado, com notas de chocolate que abraçam o paladar. A xícara acolhedora para o café da manhã e para a pausa da tarde.</p>
+          <h3>Torra <em>Cacau</em></h3>
+          <p>Notas de cacau, rapadura e castanha, com corpo macio e final doce. A xícara acolhedora do café da manhã e da pausa da tarde.</p>
           <div class="chips">
             <span class="chip">Embalagem <b>250g</b></span>
             <span class="chip">Embalagem <b>500g</b></span>
             <span class="chip">Torrado e moído</span>
           </div>
-          <a class="btn btn-brown magnetic" href="https://wa.me/5535999085623?text=Ol%C3%A1!%20Quero%20pedir%20a%20Linha%20Chocolate%20do%20Caf%C3%A9%20Mont%C3%A9lia." target="_blank" rel="noopener">Pedir a Linha Chocolate</a>
+          <a class="btn btn-brown magnetic" href="https://wa.me/5531991222846?text=Ol%C3%A1!%20Vi%20a%20demonstra%C3%A7%C3%A3o%20da%20Orvalho%20e%20quero%20pedir%20a%20Torra%20Cacau." target="_blank" rel="noopener">Pedir a Torra Cacau</a>
         </div>
       </article>
 
       <article class="line-card tilt reveal">
         <div class="line-media">
-          <img src="assets/linha-gourmet.webp" alt="Embalagem verde da Linha Gourmet sobre juta e madeira, com grãos de café, cerejas vermelhas e xícara com latte art" loading="lazy">
-          <span class="line-tag">Linha Gourmet</span>
+          <img src="assets/linha-reserva.webp" alt="Embalagem verde da Torra Reserva sobre juta e madeira, com grãos de café, cerejas vermelhas e xícara com latte art" loading="lazy">
+          <span class="line-tag">Torra Reserva</span>
         </div>
         <div class="line-body">
-          <h3>Torra <em>Gourmet</em></h3>
-          <p>Aroma intenso e sabor refinado, para quem aprecia cada detalhe da xícara — do primeiro perfume ao último gole.</p>
+          <h3>Torra <em>Reserva</em></h3>
+          <p>Notas florais, de mel e frutas vermelhas, com acidez viva e final longo. Para quem gosta de prestar atenção em cada gole.</p>
           <div class="chips">
             <span class="chip">Embalagem <b>250g</b></span>
             <span class="chip">Embalagem <b>500g</b></span>
             <span class="chip">Torrado e moído</span>
           </div>
-          <a class="btn btn-wa magnetic" href="https://wa.me/5535999085623?text=Ol%C3%A1!%20Quero%20pedir%20a%20Linha%20Gourmet%20do%20Caf%C3%A9%20Mont%C3%A9lia." target="_blank" rel="noopener">Pedir a Linha Gourmet</a>
+          <a class="btn btn-wa magnetic" href="https://wa.me/5531991222846?text=Ol%C3%A1!%20Vi%20a%20demonstra%C3%A7%C3%A3o%20da%20Orvalho%20e%20quero%20pedir%20a%20Torra%20Reserva." target="_blank" rel="noopener">Pedir a Torra Reserva</a>
         </div>
       </article>
     </div>
@@ -458,12 +456,12 @@ footer{background:#0c2718;color:#d9c9a3;padding:54px 0 calc(40px + max(env(safe-
     <div class="sizes-strip reveal">
       <div>
         <h3>Para casa ou para o seu negócio</h3>
-        <p>Varejo para quem ama café de verdade e revenda para cafeterias, empórios e comerciantes que querem servir Montélia.</p>
+        <p>Varejo para quem ama café de verdade e revenda para cafeterias, empórios e comerciantes que querem servir Orvalho.</p>
       </div>
       <div class="sizes-nums">
         <div><b>250g</b><span>embalagem</span></div>
         <div><b>500g</b><span>embalagem</span></div>
-        <div><b>2</b><span>linhas</span></div>
+        <div><b>2</b><span>torras</span></div>
       </div>
     </div>
   </div>
@@ -474,27 +472,27 @@ footer{background:#0c2718;color:#d9c9a3;padding:54px 0 calc(40px + max(env(safe-
   <div class="wrap galeria-head">
     <div class="sec-head reveal" style="margin-bottom:0">
       <p class="eyebrow">Do grão à xícara</p>
-      <h2 data-split>Uma viagem pelas <em>montanhas</em></h2>
+      <h2 data-split>Uma viagem pela <em>serra</em></h2>
       <p>Use as setas para passear da serra até a mesa posta, no seu ritmo.</p>
     </div>
   </div>
   <div class="h-viewport" id="hViewport" role="region" aria-roledescription="carrossel" aria-label="Galeria: do grão à xícara. Use os botões anterior e próximo, os indicadores ou deslize para o lado." tabindex="0">
     <div class="h-track" id="hTrack">
-      <figure class="h-panel" role="group" aria-roledescription="foto" aria-label="1 de 4: As montanhas do Sul de Minas">
-        <img src="assets/essencia-mesa.webp" alt="Montanhas do Sul de Minas ao amanhecer, com mesa de madeira, saca de grãos e xícara de café" loading="lazy" draggable="false">
-        <figcaption class="h-cap"><p class="eyebrow">Origem</p><h3>As montanhas do Sul de Minas</h3><p>Altitude e neblina da manhã: o cenário onde o Montélia começa.</p></figcaption>
+      <figure class="h-panel" role="group" aria-roledescription="foto" aria-label="1 de 4: A serra ao amanhecer">
+        <img src="assets/origem-mesa.webp" alt="Montanhas da serra ao amanhecer, com mesa de madeira, saca de grãos e xícara de café" loading="lazy" draggable="false">
+        <figcaption class="h-cap"><p class="eyebrow">Origem</p><h3>A serra ao amanhecer</h3><p>Altitude e neblina da manhã: o cenário onde a Orvalho começa.</p></figcaption>
       </figure>
       <figure class="h-panel" role="group" aria-roledescription="foto" aria-label="2 de 4: Grãos escolhidos um a um">
-        <img src="assets/galeria-graos.jpg" alt="Grãos de café torrados derramando de uma saca de juta sobre madeira" loading="lazy" draggable="false">
-        <figcaption class="h-cap"><p class="eyebrow">Seleção</p><h3>Grãos escolhidos um a um</h3><p>O cuidado na seleção é o que separa um café comum de um café especial.</p></figcaption>
+        <img src="assets/ritual-graos.jpg" alt="Grãos de café torrados derramando de uma saca de juta sobre madeira" loading="lazy" draggable="false">
+        <figcaption class="h-cap"><p class="eyebrow">Seleção</p><h3>Grãos escolhidos um a um</h3><p>Só cereja madura entra no lote: é esse cuidado que separa um café comum de um café especial.</p></figcaption>
       </figure>
       <figure class="h-panel" role="group" aria-roledescription="foto" aria-label="3 de 4: Madeira, grãos e calma">
-        <img src="assets/linha-chocolate.webp" alt="Linha Chocolate com grãos, chocolate e espresso sobre mesa de madeira escura" loading="lazy" draggable="false">
-        <figcaption class="h-cap"><p class="eyebrow">A mesa</p><h3>Madeira, grãos e calma</h3><p>O ritual mineiro: café passado na hora, sem pressa.</p></figcaption>
+        <img src="assets/linha-cacau.webp" alt="Torra Cacau com grãos, chocolate e espresso sobre mesa de madeira escura" loading="lazy" draggable="false">
+        <figcaption class="h-cap"><p class="eyebrow">A mesa</p><h3>Madeira, grãos e calma</h3><p>O ritual da serra: café passado na hora, sem pressa.</p></figcaption>
       </figure>
       <figure class="h-panel" role="group" aria-roledescription="foto" aria-label="4 de 4: Onde tudo se encontra">
-        <img src="assets/galeria-xicara.webp" alt="Xícara de vidro com latte art e vapor, sobre pedestal dourado" loading="lazy" draggable="false">
-        <figcaption class="h-cap"><p class="eyebrow">A xícara</p><h3>Onde tudo se encontra</h3><p>Sabor, aroma e tradição — servidos na sua mesa.</p></figcaption>
+        <img src="assets/hero-xicara.webp" alt="Xícara de vidro com latte art e vapor, sobre pedestal dourado" loading="lazy" draggable="false">
+        <figcaption class="h-cap"><p class="eyebrow">A xícara</p><h3>Onde tudo se encontra</h3><p>Doçura, aroma e altitude — servidos na sua mesa.</p></figcaption>
       </figure>
     </div>
   </div>
@@ -502,7 +500,7 @@ footer{background:#0c2718;color:#d9c9a3;padding:54px 0 calc(40px + max(env(safe-
     <div class="h-meta">
       <p class="h-counter" id="hCounter" aria-hidden="true">01 <span>/ 04</span></p>
       <div class="h-dots" id="hDots" role="group" aria-label="Escolher foto da galeria">
-        <button type="button" class="h-dot is-active" data-slide="0" aria-label="Ir para a foto 1: As montanhas do Sul de Minas" aria-current="true"><i></i></button>
+        <button type="button" class="h-dot is-active" data-slide="0" aria-label="Ir para a foto 1: A serra ao amanhecer" aria-current="true"><i></i></button>
         <button type="button" class="h-dot" data-slide="1" aria-label="Ir para a foto 2: Grãos escolhidos um a um"><i></i></button>
         <button type="button" class="h-dot" data-slide="2" aria-label="Ir para a foto 3: Madeira, grãos e calma"><i></i></button>
         <button type="button" class="h-dot" data-slide="3" aria-label="Ir para a foto 4: Onde tudo se encontra"><i></i></button>
@@ -521,42 +519,42 @@ footer{background:#0c2718;color:#d9c9a3;padding:54px 0 calc(40px + max(env(safe-
   <div class="galeria-foot"></div>
 </section>
 
-<!-- 5 · INSTAGRAM -->
-<section class="insta section-pad" id="instagram">
+<!-- 5 · RITUAIS -->
+<section class="rituais section-pad" id="rituais">
   <div class="wrap">
     <div class="sec-head reveal">
-      <p class="eyebrow">No Instagram</p>
-      <h2 data-split>Acompanhe o <em>@cafemontelia</em></h2>
-      <p>Novidades, bastidores e o café mineiro de perto. Toque em uma foto para ver a publicação original.</p>
+      <p class="eyebrow">Rituais</p>
+      <h2 data-split>Pequenos rituais, <em>grandes manhãs</em></h2>
+      <p>Do primeiro vapor ao último gole: os momentos que a Orvalho foi criada para acompanhar.</p>
     </div>
-    <div class="insta-grid">
-      <a class="insta-post reveal" href="https://www.instagram.com/p/DhJp8DHJiEj/" target="_blank" rel="noopener" aria-label="Ver publicação do Café Montélia no Instagram">
-        <img src="assets/post-xicara.jpg" alt="Xícara de café com latte art sobre pedestal dourado" loading="lazy">
-        <figcaption><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg>@cafemontelia</figcaption>
-      </a>
-      <a class="insta-post reveal" href="https://www.instagram.com/p/DhDNLUzJ392/" target="_blank" rel="noopener" aria-label="Ver o catálogo comercial do Café Montélia no Instagram">
-        <img src="assets/post-catalogo.jpg" alt="Linha Chocolate com grãos de café e chocolate sobre madeira" loading="lazy">
-        <figcaption><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg>Catálogo comercial</figcaption>
-      </a>
-      <a class="insta-post reveal" href="https://www.instagram.com/p/DhDKhzXHvXa/" target="_blank" rel="noopener" aria-label="Ver a primeira edição do Café Montélia no Instagram">
-        <img src="assets/post-gourmet.jpg" alt="Linha Gourmet com cerejas de café e xícara com latte art" loading="lazy">
-        <figcaption><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg>Primeira edição</figcaption>
-      </a>
-      <a class="insta-post reveal" href="https://www.instagram.com/p/DhIzf9rHx-B/" target="_blank" rel="noopener" aria-label="Ver publicação sobre qualidade do café no Instagram">
-        <img src="assets/galeria-graos.jpg" alt="Grãos de café derramando de saca de juta" loading="lazy">
-        <figcaption><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg>Do grão à xícara</figcaption>
-      </a>
-      <a class="insta-post reveal" href="https://www.instagram.com/p/DgvsgimplHq/" target="_blank" rel="noopener" aria-label="Ver publicação sobre a origem do Café Montélia no Instagram">
-        <img src="assets/post-montanhas.jpg" alt="Xícara de café diante das montanhas do Sul de Minas" loading="lazy">
-        <figcaption><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg>Tudo começa com um grão</figcaption>
-      </a>
-      <a class="insta-post reveal" href="https://www.instagram.com/p/Dg0VNbWJXZa/" target="_blank" rel="noopener" aria-label="Ver publicação do Café Montélia no Instagram">
-        <img src="assets/post-vapor.jpg" alt="Vapor subindo da xícara com grãos e gelo flutuando" loading="lazy">
-        <figcaption><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg>Café passado na hora</figcaption>
-      </a>
+    <div class="rituais-grid">
+      <figure class="ritual-card reveal">
+        <img src="assets/ritual-xicara.jpg" alt="Xícara de café com latte art sobre pedestal dourado" loading="lazy">
+        <figcaption><b>A primeira xícara</b><span>O dia só começa depois dela.</span></figcaption>
+      </figure>
+      <figure class="ritual-card reveal">
+        <img src="assets/ritual-cacau.jpg" alt="Torra Cacau com grãos de café e chocolate sobre madeira" loading="lazy">
+        <figcaption><b>Torra Cacau</b><span>Doçura de rapadura e castanha.</span></figcaption>
+      </figure>
+      <figure class="ritual-card reveal">
+        <img src="assets/ritual-reserva.jpg" alt="Torra Reserva com cerejas de café e xícara com latte art" loading="lazy">
+        <figcaption><b>Torra Reserva</b><span>Flores, mel e frutas vermelhas.</span></figcaption>
+      </figure>
+      <figure class="ritual-card reveal">
+        <img src="assets/ritual-graos.jpg" alt="Grãos de café derramando de saca de juta" loading="lazy">
+        <figcaption><b>Do grão à xícara</b><span>Seleção grão a grão, lote a lote.</span></figcaption>
+      </figure>
+      <figure class="ritual-card reveal">
+        <img src="assets/ritual-serra.jpg" alt="Xícara de café diante das montanhas da serra" loading="lazy">
+        <figcaption><b>Tudo começa na serra</b><span>Altitude, névoa e paciência.</span></figcaption>
+      </figure>
+      <figure class="ritual-card reveal">
+        <img src="assets/ritual-vapor.jpg" alt="Vapor subindo da xícara com grãos e gelo flutuando" loading="lazy">
+        <figcaption><b>Passado na hora</b><span>O perfume que acorda a casa.</span></figcaption>
+      </figure>
     </div>
-    <div class="insta-cta reveal">
-      <a class="btn btn-ghost magnetic" href="https://www.instagram.com/cafemontelia" target="_blank" rel="noopener">Seguir @cafemontelia</a>
+    <div class="rituais-cta reveal">
+      <a class="btn btn-ghost magnetic" href="#linhas">Escolher minha torra</a>
     </div>
   </div>
 </section>
@@ -569,40 +567,40 @@ footer{background:#0c2718;color:#d9c9a3;padding:54px 0 calc(40px + max(env(safe-
   </svg>
   <div class="wrap pedidos-inner">
     <p class="eyebrow reveal">Pedidos</p>
-    <h2 data-split>Peça o seu Montélia <em>pelo WhatsApp</em></h2>
-    <p class="reveal">Conte pra gente qual linha você quer — Chocolate ou Gourmet, 250g ou 500g — e combinamos o seu pedido direto na conversa.</p>
+    <h2 data-split>Peça o seu Orvalho <em>pelo WhatsApp</em></h2>
+    <p class="reveal">Conte pra gente qual torra você quer — Cacau ou Reserva, 250g ou 500g — e combinamos o seu pedido direto na conversa.</p>
     <div class="pedidos-cards">
       <article class="pedido-card reveal">
         <h3>Para a sua casa</h3>
-        <p>Varejo para quem ama café de verdade: o Montélia na sua mesa, no café da manhã e na pausa da tarde.</p>
+        <p>Varejo para quem ama café de verdade: a Orvalho na sua mesa, no café da manhã e na pausa da tarde.</p>
       </article>
       <article class="pedido-card reveal">
         <h3>Para o seu negócio</h3>
-        <p>Revenda para cafeterias, empórios, comerciantes e revendedores. Seja um parceiro comercial Montélia.</p>
+        <p>Revenda para cafeterias, empórios, comerciantes e revendedores. Seja um parceiro comercial Orvalho.</p>
       </article>
     </div>
-    <a class="btn btn-gold magnetic reveal" href="https://wa.me/5535999085623?text=Ol%C3%A1!%20Quero%20fazer%20um%20pedido%20do%20Caf%C3%A9%20Mont%C3%A9lia." target="_blank" rel="noopener">
+    <a class="btn btn-gold magnetic reveal" href="https://wa.me/5531991222846?text=Ol%C3%A1!%20Vi%20a%20demonstra%C3%A7%C3%A3o%20da%20Orvalho%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">
       <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.48-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.14-.13.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.38-.02-.53-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.11 3.22 5.1 4.51.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.58-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35ZM12.04 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.83 9.83 0 0 1 6.99 2.9 9.83 9.83 0 0 1 2.9 7c0 5.45-4.45 9.87-9.9 9.87Zm8.42-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.48-8.41Z"/></svg>
       Fazer meu pedido
     </a>
-    <p class="pedidos-phone reveal">WhatsApp <b>(35) 99908-5623</b> · Varejo e revenda</p>
+    <p class="pedidos-phone reveal">WhatsApp de demonstração <b>(31) 99122-2846</b> · Varejo e revenda</p>
   </div>
 </section>
 </main>
 
 <footer>
   <div class="wrap foot">
-    <a class="brand" href="#inicio" aria-label="Montélia — Cafés de Origem">
-      <img src="assets/logo-montelia.jpg" alt="Logo Montélia" width="44" height="44" loading="lazy">
-      <span><b>MONTÉLIA</b><small>CAFÉS DE ORIGEM</small></span>
+    <a class="brand" href="#inicio" aria-label="Orvalho — Cafés de Altitude">
+      <img src="assets/logo-orvalho.svg" alt="Logo Orvalho" width="44" height="44" loading="lazy">
+      <span><b>ORVALHO</b><small>CAFÉS DE ALTITUDE</small></span>
     </a>
     <nav aria-label="Links do rodapé">
-      <a href="#linhas">As linhas</a>
+      <a href="#linhas">As torras</a>
       <a href="#origem">Origem</a>
-      <a href="https://www.instagram.com/cafemontelia" target="_blank" rel="noopener">Instagram @cafemontelia</a>
-      <a href="https://wa.me/5535999085623" target="_blank" rel="noopener">WhatsApp (35) 99908-5623</a>
+      <a href="#rituais">Rituais</a>
+      <a href="https://wa.me/5531991222846" target="_blank" rel="noopener">WhatsApp (31) 99122-2846</a>
     </nav>
-    <small>Montélia — Cafés de Origem · Cafés especiais do Sul de Minas. Sabor, aroma e tradição mineira. Varejo e revenda pelo WhatsApp.</small>
+    <small>Orvalho — Cafés de Altitude é uma <b>marca fictícia</b>, criada apenas para demonstração. Produtos, textos e valores apresentados são ilustrativos e não correspondem a uma empresa real. O WhatsApp exibido é um número de teste.</small>
   </div>
 </footer>
 
@@ -663,8 +661,12 @@ document.addEventListener("DOMContentLoaded", function(){
 
   document.documentElement.classList.add("film-on");
   var TOTAL = 100;
-  var SET = window.innerWidth <= 820 ? "film-m" : "film-d";
-  var frames = new Array(TOTAL);
+  /* sprites WebP: 10 folhas por conjunto, 10 quadros por folha (2 colunas x 5 linhas) */
+  var PER = 10, COLS = 2, SPRITES = TOTAL / PER;
+  var SET = window.innerWidth <= 820 ? "m" : "d";
+  var FRAME_W = SET === "m" ? 880 : 1280;
+  var FRAME_H = SET === "m" ? 495 : 720;
+  var frames = new Array(SPRITES);
   var loaded = 0, errors = 0, ready = false;
   var target = 0, current = 0, rafId = null, lastTime = 0, inView = true;
   var isMobile = window.innerWidth <= 820;
@@ -701,14 +703,14 @@ document.addEventListener("DOMContentLoaded", function(){
     document.documentElement.classList.add("story-static");
   }
   function onProgress(){
-    if(splashBar) splashBar.style.transform = "scaleX(" + (loaded / TOTAL) + ")";
-    if(splashText) splashText.textContent = "Preparando a xícara… " + Math.round(loaded / TOTAL * 100) + "%";
-    if(loaded >= TOTAL){
-      if(errors > TOTAL * 0.2) failStatic();
+    if(splashBar) splashBar.style.transform = "scaleX(" + (loaded / SPRITES) + ")";
+    if(splashText) splashText.textContent = "Preparando a xícara… " + Math.round(loaded / SPRITES * 100) + "%";
+    if(loaded >= SPRITES){
+      if(errors > SPRITES * 0.2) failStatic();
       else release();
     }
   }
-  for(var n = 0; n < TOTAL; n++){
+  for(var n = 0; n < SPRITES; n++){
     (function(idx){
       var img = new Image();
       img.decoding = "async";
@@ -725,16 +727,23 @@ document.addEventListener("DOMContentLoaded", function(){
         else finish(true);
       };
       img.onerror = function(){ finish(false); };
-      img.src = "assets/" + SET + "/quadro-" + String(idx + 1).padStart(3, "0") + ".webp";
+      img.src = "assets/filme/sprite-" + SET + "-" + String(idx + 1).padStart(2, "0") + ".webp";
       frames[idx] = img;
     })(n);
   }
 
+  function frameRect(i){
+    var sheet = frames[Math.floor(i / PER)];
+    if(!sheet || !sheet.naturalWidth) return null;
+    var k = i % PER;
+    return { img: sheet, sx: (k % COLS) * FRAME_W, sy: Math.floor(k / COLS) * FRAME_H, sw: FRAME_W, sh: FRAME_H };
+  }
   function frameAt(i){
-    if(frames[i] && frames[i].naturalWidth) return frames[i];
+    var r = frameRect(i);
+    if(r) return r;
     for(var d = 1; d < TOTAL; d++){
-      if(i - d >= 0 && frames[i - d].naturalWidth) return frames[i - d];
-      if(i + d < TOTAL && frames[i + d].naturalWidth) return frames[i + d];
+      if(i - d >= 0 && (r = frameRect(i - d))) return r;
+      if(i + d < TOTAL && (r = frameRect(i + d))) return r;
     }
     return null;
   }
@@ -746,23 +755,23 @@ document.addEventListener("DOMContentLoaded", function(){
     return isMobile ? 0.62 : 0.85;
   }
   function fgTopFor(W, H, img, p){
-    var fgH = W * img.naturalHeight / (img.naturalWidth * cropFrac(p));
+    var fgH = W * img.sh / (img.sw * cropFrac(p));
     return H - fgH; /* faixa ancorada na base do palco, junto ao painel */
   }
   function drawFrame(img, p, alpha){
     if(!img) return;
     var W = canvas.width, H = canvas.height;
-    var iw = img.naturalWidth, ih = img.naturalHeight;
+    var iw = img.sw, ih = img.sh;
     ctx.globalAlpha = alpha;
     if(W / H >= 1.45){
       /* desktop full-bleed cover, sem distorção, ancorado na base:
          a mesa fica no rodapé e a xícara inteira nunca é cortada */
       var s = Math.max(W / iw, H / ih), dw = iw * s, dh = ih * s;
-      ctx.drawImage(img, (W - dw) * 0.5, H - dh, dw, dh);
+      ctx.drawImage(img.img, img.sx, img.sy, iw, ih, (W - dw) * 0.5, H - dh, dw, dh);
     }else{
       var fw = cropFrac(p), sw = iw * fw, sx = (iw - sw) * 0.5;
       var fgH = W * ih / sw;
-      ctx.drawImage(img, sx, 0, sw, ih, 0, H - fgH, W, fgH);
+      ctx.drawImage(img.img, img.sx + sx, img.sy, sw, ih, 0, H - fgH, W, fgH);
     }
     ctx.globalAlpha = 1;
   }
@@ -775,7 +784,7 @@ document.addEventListener("DOMContentLoaded", function(){
     if(!img) return;
     if(W / H < 1.45){
       /* fundo ambiente: o mesmo quadro reduzido e ampliado (desfoque barato) */
-      blurCtx.drawImage(img, 0, 0, 128, 72);
+      blurCtx.drawImage(img.img, img.sx, img.sy, img.sw, img.sh, 0, 0, 128, 72);
       var s = Math.max(W / 128, H / 72);
       ctx.globalAlpha = 1;
       ctx.drawImage(blurCanvas, (W - 128 * s) / 2, (H - 72 * s) / 2, 128 * s, 72 * s);
@@ -812,7 +821,7 @@ document.addEventListener("DOMContentLoaded", function(){
   /* narrativa sincronizada aos beats do vídeo, uma frase por vez, sem
      cruzamento: origem/plantação 0–27% · essência/café caindo e fundo
      mudando 33–55% · experiência/café verde, xícara cheia 60–78% ·
-     Montélia/vapor e CTA 83–100% */
+     Orvalho/vapor e CTA 83–100% */
   var lastOps = [-1, -1, -1, -1], lastScene = -1;
   function applyText(p){
     var ops = [

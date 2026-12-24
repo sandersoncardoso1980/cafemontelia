@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="Orvalho — Cafés de Altitude">
+  <circle cx="120" cy="120" r="118" fill="#123524"/>
+  <circle cx="120" cy="120" r="112" fill="none" stroke="#d4af5f" stroke-width="3"/>
+  <circle cx="120" cy="120" r="100" fill="none" stroke="#e8cf9a" stroke-width="1.4" opacity="0.75"/>
+  <!-- sol nascendo atrás da serra -->
+  <path d="M74 118 A46 46 0 0 1 166 118" fill="none" stroke="#d4af5f" stroke-width="4" stroke-linecap="round"/>
+  <!-- cumeeira -->
+  <path d="M52 132 L92 88 L110 112 L128 84 L188 132" fill="none" stroke="#f3e8cf" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- linha do horizonte -->
+  <path d="M48 146 H192" stroke="#d4af5f" stroke-width="4" stroke-linecap="round"/>
+  <!-- gotas de orvalho -->
+  <g fill="#e8cf9a">
+    <path d="M92 160 c5 7 8 11 8 15 a8 8 0 1 1 -16 0 c0 -4 3 -8 8 -15z"/>
+    <path d="M120 166 c5 7 8 11 8 15 a8 8 0 1 1 -16 0 c0 -4 3 -8 8 -15z"/>
+    <path d="M148 160 c5 7 8 11 8 15 a8 8 0 1 1 -16 0 c0 -4 3 -8 8 -15z"/>
+  </g>
+</svg>

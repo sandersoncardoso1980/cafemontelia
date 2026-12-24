@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://cafemontelia.alquimia-digital.workers.dev/sitemap.xml
+# TODO: apos definir o dominio, acrescentar:
+# Sitemap: https://SEU-DOMINIO/sitemap.xml
